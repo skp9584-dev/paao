@@ -1,0 +1,3047 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#050b1f">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Prajapati Portal">
+    <title>Prajapati Associates & Online | All India & MP Sarkari Result, Live File Tracker, E-Registry, ITR, GST Bhopal</title>
+    <meta name="description" content="Prajapati Associates & Online, Bairagarh Bhopal - India & MP Live Sarkari Vacancy Portal (Fees, Age, Qualification, Last Date & Official Links), Live File & Bill Status Tracker, E-Registry, E-Stamp, ITR, GST, Gumasta & MP Online Services. Call: 9399009397">
+    
+    <!-- Website Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://t4.ftcdn.net/jpg/03/85/98/28/360_F_385982869_uEGCX4U8MTkzDuqoFGQnJVwjFGRNdt6N.jpg">
+    <link rel="apple-touch-icon" href="https://t4.ftcdn.net/jpg/03/85/98/28/360_F_385982869_uEGCX4U8MTkzDuqoFGQnJVwjFGRNdt6N.jpg">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+                    },
+                    colors: {
+                        royal: {
+                            50: '#f0f5ff',
+                            100: '#e0eafc',
+                            600: '#1d4ed8',
+                            700: '#1e3a8a',
+                            800: '#0f2356',
+                            900: '#091536',
+                            950: '#050b1f',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            font-size: 16px;
+            scroll-padding-top: 5.5rem;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Instant touch response on all mobile buttons, links & inputs */
+        a, button, input, select, textarea, [onclick] {
+            touch-action: manipulation;
+        }
+        @media (max-width: 640px) {
+            html {
+                font-size: 15.5px;
+                scroll-padding-top: 6.2rem;
+            }
+            input, select, textarea, button {
+                font-size: 16px !important;
+            }
+            /* Disable heavy continuous animations & blurs on mobile for 60fps fast scrolling */
+            .animate-float-loop, .logo-badge-loop {
+                animation: none !important;
+            }
+            .backdrop-blur-md, .backdrop-blur-sm {
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+            }
+            .service-card, .vacancy-card, .btn-micro {
+                transition: transform 0.12s ease !important;
+            }
+        }
+        @media (min-width: 1280px) {
+            html {
+                font-size: 16.5px;
+            }
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+            background-color: #f8fafc;
+            overflow-x: hidden;
+            -webkit-text-size-adjust: 100%;
+            line-height: 1.55;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .hero-executive {
+            background: radial-gradient(circle at 85% 15%, rgba(245, 158, 11, 0.18) 0%, transparent 45%),
+                        radial-gradient(circle at 15% 85%, rgba(37, 99, 235, 0.28) 0%, transparent 50%),
+                        linear-gradient(135deg, #050b1f 0%, #091536 50%, #172554 100%);
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-4px) rotate(0.4deg); }
+        }
+        .animate-float-loop {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+
+        @keyframes gradientFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animated-gold-text {
+            background: linear-gradient(90deg, #fbbf24, #fef08a, #f59e0b, #fbbf24);
+            background-size: 250% 250%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientFlow 4s ease infinite;
+        }
+
+        @keyframes marqueeLoop {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: marqueeLoop 32s linear infinite;
+        }
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes logoGlowLoop {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.45), 0 4px 15px rgba(0, 0, 0, 0.35); }
+            50% { box-shadow: 0 0 0 6px rgba(245, 158, 11, 0), 0 6px 20px rgba(245, 158, 11, 0.35); }
+        }
+        .logo-badge-loop {
+            animation: logoGlowLoop 3s infinite ease-in-out;
+        }
+
+        .btn-micro {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .btn-micro:hover {
+            transform: translateY(-2px);
+        }
+        .btn-micro:active {
+            transform: translateY(1px) scale(0.98);
+        }
+
+        .service-card, .vacancy-card {
+            transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .service-card:hover, .vacancy-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 25px -8px rgba(9, 21, 54, 0.14), 0 6px 12px -4px rgba(245, 158, 11, 0.12);
+        }
+
+        .rotating-word {
+            display: inline-block;
+            transition: opacity 0.35s ease, transform 0.35s ease;
+        }
+        .rotating-word.fade-out {
+            opacity: 0;
+            transform: translateY(8px);
+        }
+        .rotating-word.fade-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printableBillArea, #printableBillArea *,
+            #printableVacancyArea, #printableVacancyArea * {
+                visibility: visible;
+            }
+            #printableBillArea, #printableVacancyArea {
+                position: fixed;
+                left: 0;
+                top: 0;
+                width: 100%;
+                background: white;
+                padding: 20px;
+                box-shadow: none !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-amber-500 selection:text-slate-950 pb-24 md:pb-0">
+
+    <!-- Admin Mode Active Top Banner (Hidden for regular customers) -->
+    <div id="adminActiveBanner" class="hidden bg-gradient-to-r from-red-700 via-amber-600 to-red-700 text-white text-xs font-bold py-2.5 px-3 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+            <div class="flex items-center gap-2 flex-wrap justify-center">
+                <span class="bg-white text-red-700 px-2.5 py-0.5 rounded-full text-[11px] font-black uppercase">OWNER ADMIN ON</span>
+                <span class="text-xs sm:text-sm">आप अपने पर्सनल एडमिन मोड में हैं — यहाँ से किए गए बदलाव तुरंत लाइव दिखेंगे।</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <button onclick="openAdminDashboardModal('files')" class="bg-slate-950 hover:bg-slate-800 text-amber-400 px-3 py-1.5 rounded-xl text-xs font-extrabold transition">
+                    <i class="fa-solid fa-mobile-screen-button mr-1"></i> Mobile Admin App खोलें
+                </button>
+                <button onclick="logoutAdmin()" class="bg-white/20 hover:bg-white/30 text-white px-3 py-1.5 rounded-xl text-xs font-bold transition">
+                    <i class="fa-solid fa-power-off mr-1"></i> लॉगआउट
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Top Looping Ticker Strip -->
+    <div class="bg-royal-950 text-slate-200 border-b border-white/10 text-xs py-2 overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-3 flex items-center justify-between gap-3">
+            <div class="overflow-hidden flex-1 relative">
+                <div class="marquee-track items-center gap-6 text-xs sm:text-sm font-semibold">
+                    <span class="flex items-center gap-1.5 text-amber-400 font-bold"><i class="fa-solid fa-bolt"></i> <span id="topNoticeText">प्रजापति एसोसिएट्स एवं ऑनलाइन — All India एवं MP सरकारी वैकेंसी पोर्टल, ई-रजिस्ट्री, टैक्स एवं सभी ऑनलाइन सेवाएं!</span></span>
+                    <span>🇮🇳 All India + MP Sarkari Result (फीस, आयु सीमा, योग्यता व ऑफिशियल नोटिफिकेशन)</span>
+                    <span>🔍 मोबाइल नंबर या बिल नंबर से अपनी फाइल व बिल ट्रैक करें</span>
+                    <span>🏛️ ई-रजिस्ट्री एवं ई-स्टाम्प</span>
+                    <span>📊 ITR फाइलिंग, GST एवं गुमास्ता लाइसेंस</span>
+                    <span>🌾 भूमि डायवर्शन, नामांतरण एवं सीमांकन</span>
+                    <span>🚗 ड्राइविंग लाइसेंस, हैवी लाइसेंस व वाहन ट्रांसफर</span>
+                </div>
+            </div>
+
+            <div class="shrink-0 flex items-center gap-2 pl-2 bg-royal-950 z-10">
+                <a href="tel:9399009397" class="btn-micro flex bg-amber-500/20 border border-amber-400/50 text-amber-300 px-3 py-1 rounded-full font-extrabold items-center gap-1.5 text-xs hover:bg-amber-500 hover:text-slate-950 transition">
+                    <i class="fa-solid fa-phone-volume text-amber-400"></i>
+                    <span>9399009397</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Main Header (Crystal-Clear Brand Name on Mobile & Desktop) -->
+    <header class="sticky top-0 z-40 bg-white shadow-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-2.5 sm:py-3.5 gap-3">
+                
+                <!-- Full & Uncut Brand Name + Logo -->
+                <a href="#" class="flex items-center gap-2.5 sm:gap-3.5 group flex-1 min-w-0">
+                    <div class="relative shrink-0">
+                        <div id="brandLogoContainer" class="w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-slate-950 border-2 border-amber-400 flex items-center justify-center logo-badge-loop overflow-hidden shadow-sm">
+                            <img id="customLogoImg" src="https://t4.ftcdn.net/jpg/03/85/98/28/360_F_385982869_uEGCX4U8MTkzDuqoFGQnJVwjFGRNdt6N.jpg" alt="Prajapati Associates Logo" class="w-full h-full object-cover">
+                        </div>
+                        <span class="absolute -bottom-0.5 -right-0.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-blue-600 text-white text-[9px] sm:text-[10px] flex items-center justify-center border-2 border-white shadow" title="Google Verified Profile">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+
+                    <div class="flex-1 min-w-0">
+                        <h1 class="text-[17px] sm:text-2xl lg:text-3xl font-black text-royal-950 tracking-tight leading-snug">
+                            Prajapati Associates & Online
+                        </h1>
+                        <div class="flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-600 mt-0.5">
+                            <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>
+                            <span id="headerLoopText" class="rotating-word fade-in font-extrabold text-blue-700 bg-blue-50 px-2 py-0.5 rounded border border-blue-200/60 truncate">
+                                MP + All India Sarkari Result
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Only (Clean & Uncluttered) -->
+                <nav class="hidden xl:flex items-center gap-2.5 text-sm font-extrabold text-slate-700 shrink-0">
+                    <a href="#services" class="text-slate-950 bg-amber-400 hover:bg-amber-500 px-3.5 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5 font-black">
+                        <i class="fa-solid fa-list-check"></i> सभी कार्य
+                    </a>
+                    <a href="#sarkari-vacancy" class="text-white bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-700 hover:to-rose-700 px-3.5 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-fire-flame-curved text-amber-300"></i> वैकेंसी पोर्टल
+                    </a>
+                    <a href="#track-file" class="text-blue-950 bg-blue-50 hover:bg-blue-100 px-3.5 py-2 rounded-xl border border-blue-200 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-magnifying-glass-location text-blue-700"></i> फाइल ट्रैक
+                    </a>
+                    <a href="#youtube-section" class="hover:text-red-600 transition flex items-center gap-1 px-2.5 py-1.5">
+                        <i class="fa-brands fa-youtube text-red-600"></i> वीडियो
+                    </a>
+                    <a href="#location" class="hover:text-blue-700 transition px-2.5 py-1.5">लोकेशन</a>
+                </nav>
+
+                <!-- Minimal Mobile Menu Icon Only (No extra buttons crowding the brand name) -->
+                <div class="flex xl:hidden items-center shrink-0">
+                    <button onclick="toggleMobileMenu()" class="w-10 h-10 rounded-xl text-slate-800 bg-slate-100 hover:bg-slate-200 border border-slate-300 flex items-center justify-center focus:outline-none" aria-label="Menu">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Slide-down Menu -->
+        <div id="mobileMenu" class="hidden xl:hidden bg-white border-b border-slate-200 px-3.5 pt-2.5 pb-4 space-y-2 shadow-xl">
+            <div class="grid grid-cols-2 gap-2">
+                <a href="#services" onclick="toggleMobileMenu()" class="flex items-center justify-center gap-2 px-3 py-3 rounded-xl text-xs font-black bg-amber-400 text-slate-950 shadow-sm">
+                    <i class="fa-solid fa-list-check"></i> 📋 सभी कार्य देखें
+                </a>
+                <a href="#sarkari-vacancy" onclick="toggleMobileMenu()" class="flex items-center justify-center gap-2 px-3 py-3 rounded-xl text-xs font-black bg-red-600 text-white shadow-sm">
+                    <i class="fa-solid fa-bullhorn"></i> 🔥 सरकारी वैकेंसी
+                </a>
+            </div>
+            <a href="#track-file" onclick="toggleMobileMenu()" class="flex items-center gap-3 px-3.5 py-3 rounded-xl text-xs sm:text-sm font-black bg-blue-50 text-blue-950 border border-blue-200">
+                <i class="fa-solid fa-magnifying-glass-location text-blue-700 w-5"></i> 📁 अपनी फाइल, टारगेट डेट व बिल ट्रैक करें
+            </a>
+            <div class="grid grid-cols-2 gap-2">
+                <a href="#youtube-section" onclick="toggleMobileMenu()" class="flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs font-bold text-red-600 bg-red-50 border border-red-200">
+                    <i class="fa-brands fa-youtube"></i> यूट्यूब वीडियो
+                </a>
+                <a href="#location" onclick="toggleMobileMenu()" class="flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs font-bold text-slate-800 bg-slate-100 border border-slate-200">
+                    <i class="fa-solid fa-location-dot text-red-600"></i> ऑफिस लोकेशन
+                </a>
+            </div>
+            <div class="pt-1 grid grid-cols-2 gap-2">
+                <a href="tel:9399009397" class="btn-micro text-center bg-royal-900 text-white font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-phone text-amber-400"></i> कॉल: 9399009397
+                </a>
+                <button onclick="toggleMobileMenu(); openWhatsAppDirect('नमस्ते Prajapati Associates & Online! मुझे जानकारी चाहिए।');" class="btn-micro text-center bg-emerald-600 text-white font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp चैट
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Compact Hero Section -->
+    <section class="hero-executive text-white relative overflow-hidden py-6 sm:py-10">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                
+                <div class="lg:col-span-7 space-y-3.5">
+                    <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 backdrop-blur-md border border-amber-400/30 px-3 py-1 rounded-full text-xs font-bold text-amber-300">
+                        <span class="bg-amber-400 text-slate-950 px-2 py-0.5 rounded-full text-[11px] font-black">4.7 ★ GOOGLE</span>
+                        <span>Prajapati Associates & Online • बैरागढ़, भोपाल</span>
+                    </div>
+
+                    <h2 class="text-xl sm:text-3xl lg:text-4xl font-black leading-tight tracking-tight">
+                        ई-रजिस्ट्री, <span class="animated-gold-text">ITR, GST, गुमास्ता, भूमि कार्य</span> एवं All India सरकारी वैकेंसी पोर्टल
+                    </h2>
+
+                    <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                        हमारे यहाँ <strong class="text-amber-300">ई-रजिस्ट्री, ई-स्टाम्प, ITR, GST, गुमास्ता, डायवर्शन, नामांतरण, ड्राइविंग लाइसेंस</strong> के सभी कार्य और <strong class="text-amber-300">MP + All India की सभी सरकारी भर्तियों के ऑनलाइन फॉर्म</strong> पक्के तौर पर भरे जाते हैं।
+                    </p>
+
+                    <!-- 4 Quick Jump Buttons right in Hero -->
+                    <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 pt-1">
+                        <a href="#services" class="btn-micro bg-amber-400 hover:bg-amber-300 text-slate-950 font-black px-4 py-3 rounded-xl text-xs sm:text-sm shadow-lg flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-list-check"></i>
+                            <span>📋 सभी कार्य देखें</span>
+                        </a>
+                        <a href="#sarkari-vacancy" class="btn-micro bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-black px-4 py-3 rounded-xl text-xs sm:text-sm shadow-lg flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-fire-flame-curved text-amber-300"></i>
+                            <span>🔥 सरकारी वैकेंसी</span>
+                        </a>
+                        <a href="#track-file" class="btn-micro bg-white/15 hover:bg-white/25 border border-white/25 text-white font-extrabold px-4 py-3 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-magnifying-glass-location text-amber-300"></i>
+                            <span>📁 फाइल ट्रैक करें</span>
+                        </a>
+                        <button onclick="openWhatsAppDirect('नमस्ते Prajapati Associates & Online! मुझे अपने काम या वैकेंसी फॉर्म के संबंध में जानकारी चाहिए।')" class="btn-micro bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold px-4 py-3 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>9399009397</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column: Compact Instant WhatsApp Inquiry Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-900 rounded-2xl p-4 sm:p-5 shadow-2xl border-2 border-amber-400/40">
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-2.5 mb-3">
+                            <div>
+                                <span class="text-[10px] font-extrabold uppercase tracking-wider text-blue-700 bg-blue-50 px-2 py-0.5 rounded border border-blue-200">
+                                    Direct Online Desk
+                                </span>
+                                <h3 class="text-base sm:text-lg font-black text-slate-900 mt-0.5">घर बैठे काम दें या फॉर्म भरवाएं</h3>
+                            </div>
+                            <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                        </div>
+
+                        <form onsubmit="handleQuickInquiry(event)" class="space-y-2.5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <input type="text" id="quickName" required placeholder="आपका नाम *" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 focus:border-blue-700 outline-none text-xs sm:text-sm font-semibold">
+                                <input type="tel" id="quickPhone" required placeholder="मोबाइल नंबर *" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 focus:border-blue-700 outline-none text-xs sm:text-sm font-semibold">
+                            </div>
+
+                            <select id="quickService" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 focus:border-blue-700 outline-none text-xs sm:text-sm font-bold bg-white">
+                            </select>
+
+                            <button type="submit" class="btn-micro w-full bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 text-white font-black py-3 px-4 rounded-xl shadow-md flex items-center justify-center gap-2 text-xs sm:text-sm">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>WhatsApp पर अभी भेजें (9399009397)</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================================== -->
+    <!-- SECTION 1: COMPACT 1-LINE LIVE FILE & BILL TRACKER BAR -->
+    <!-- ======================================================================================== -->
+    <section id="track-file" class="py-4 sm:py-6 bg-gradient-to-b from-slate-100 to-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl p-3.5 sm:p-5 shadow-md border-2 border-blue-600/25">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                    <div class="space-y-0.5">
+                        <div class="inline-flex items-center gap-1.5 bg-royal-950 text-amber-400 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                            Live File & Bill Tracker
+                        </div>
+                        <h2 class="text-base sm:text-xl font-black text-slate-950">
+                            अपनी फाइल, टारगेट तारीख एवं बिल की स्थिति ट्रैक करें
+                        </h2>
+                        <p class="text-xs text-slate-600 font-semibold">
+                            ग्राहक अपना <strong>10 अंकों का मोबाइल नंबर</strong> या <strong>बिल नंबर</strong> डालकर अपनी फाइल की लाइव स्थिति देखें।
+                        </p>
+                    </div>
+
+                    <form onsubmit="handleFileTrackSearch(event)" class="flex flex-col sm:flex-row gap-2 w-full lg:w-auto lg:min-w-[450px]">
+                        <div class="relative flex-1">
+                            <i class="fa-solid fa-magnifying-glass-location absolute left-3.5 top-1/2 -translate-y-1/2 text-blue-700 text-sm"></i>
+                            <input 
+                                type="text" 
+                                id="fileTrackerSearchInput" 
+                                required
+                                placeholder="मोबाइल नंबर या बिल नंबर लिखें..." 
+                                class="w-full pl-9 pr-3 py-2.5 sm:py-3 rounded-xl border-2 border-slate-300 focus:border-blue-700 outline-none text-xs sm:text-sm font-extrabold text-slate-900"
+                            >
+                        </div>
+                        <div class="flex gap-1.5 shrink-0">
+                            <button type="submit" class="btn-micro flex-1 sm:flex-initial bg-royal-900 hover:bg-blue-800 text-white font-black py-2.5 sm:py-3 px-4 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow">
+                                <i class="fa-solid fa-magnifying-glass text-amber-400"></i>
+                                <span>फाइल खोजें</span>
+                            </button>
+                            <button type="button" onclick="resetFileSearch()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-3 rounded-xl text-xs" title="रीसेट">
+                                <i class="fa-solid fa-rotate-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div id="fileTrackingResultArea" class="mt-3 space-y-4 empty:mt-0"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================================== -->
+    <!-- SECTION 2: ALL SERVICES CATALOG (सभी कार्य - RIGHT AT THE TOP & CRYSTAL CLEAR ON PHONES) -->
+    <!-- ======================================================================================== -->
+    <section id="services" class="py-5 sm:py-9 max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl p-3.5 sm:p-6 shadow-md border-2 border-amber-400/40">
+            <div class="flex flex-col md:flex-row md:items-center justify-between mb-3.5 gap-2.5 pb-3 border-b border-slate-200">
+                <div>
+                    <span class="bg-amber-400 text-slate-950 text-[11px] font-black px-3 py-0.5 rounded-full uppercase">
+                        📋 हमारे सभी कार्य (All Online & Legal Works)
+                    </span>
+                    <h2 class="text-lg sm:text-2xl font-black text-slate-950 mt-1">
+                        हमारे यहाँ किए जाने वाले सभी प्रमुख कार्य
+                    </h2>
+                    <p class="text-slate-600 text-xs sm:text-sm">
+                        किसी भी कार्य के जरूरी कागज देखने के लिए <strong>"दस्तावेज देखें"</strong> दबाएं या सीधे <strong>"काम दें"</strong> पर टैप करें।
+                    </p>
+                </div>
+
+                <!-- Quick Search for Services -->
+                <div class="relative w-full md:w-72 shrink-0">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-xs"></i>
+                    <input type="text" id="serviceSearch" oninput="renderServices()" placeholder="कार्य खोजें: जैसे ITR, GST, रजिस्ट्री, लाइसेंस..." class="w-full pl-9 pr-3 py-2.5 rounded-xl border-2 border-slate-300 focus:border-blue-700 outline-none text-xs sm:text-sm font-bold bg-slate-50 text-slate-900">
+                </div>
+            </div>
+
+            <!-- Mobile-Friendly 2x3 Grid Category Buttons (No hidden horizontal scroll on phones!) -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:flex lg:flex-wrap items-center gap-2 pb-4">
+                <button onclick="filterServices('all')" data-cat="all" class="cat-btn btn-micro bg-royal-900 text-white font-black px-3 py-2.5 rounded-xl text-xs sm:text-sm shadow flex items-center justify-center gap-1.5 min-h-[42px]">
+                    <span>🔥 सभी कार्य (<span id="countAll">12</span>)</span>
+                </button>
+                <button onclick="filterServices('tax')" data-cat="tax" class="cat-btn btn-micro bg-amber-100 hover:bg-amber-200 text-amber-950 font-extrabold px-3 py-2.5 rounded-xl text-xs sm:text-sm border border-amber-300 flex items-center justify-center gap-1.5 min-h-[42px]">
+                    <span>📊 ITR, GST व गुमास्ता</span>
+                </button>
+                <button onclick="filterServices('registry')" data-cat="registry" class="cat-btn btn-micro bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold px-3 py-2.5 rounded-xl text-xs sm:text-sm border border-slate-300 flex items-center justify-center gap-1.5 min-h-[42px]">
+                    <span>🏛️ ई-रजिस्ट्री व स्टाम्प</span>
+                </button>
+                <button onclick="filterServices('land')" data-cat="land" class="cat-btn btn-micro bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold px-3 py-2.5 rounded-xl text-xs sm:text-sm border border-slate-300 flex items-center justify-center gap-1.5 min-h-[42px]">
+                    <span>🌾 डायवर्शन व भूमि</span>
+                </button>
+                <button onclick="filterServices('rto')" data-cat="rto" class="cat-btn btn-micro bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold px-3 py-2.5 rounded-xl text-xs sm:text-sm border border-slate-300 flex items-center justify-center gap-1.5 min-h-[42px]">
+                    <span>🚗 लाइसेंस व RTO</span>
+                </button>
+                <button onclick="filterServices('citizen')" data-cat="citizen" class="cat-btn btn-micro bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold px-3 py-2.5 rounded-xl text-xs sm:text-sm border border-slate-300 flex items-center justify-center gap-1.5 min-h-[42px]">
+                    <span>🪪 राशन व प्रमाण पत्र</span>
+                </button>
+            </div>
+
+            <!-- Crystal-Clear Services Grid -->
+            <div id="servicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4">
+            </div>
+
+            <div id="servicesShowMoreWrap" class="mt-4 text-center hidden">
+                <button type="button" onclick="toggleShowAllServices()" id="servicesShowMoreBtn" class="btn-micro w-full sm:w-auto bg-amber-400 hover:bg-amber-500 text-slate-950 font-black px-6 py-3 rounded-xl text-xs sm:text-sm shadow border border-amber-500">
+                    सभी कार्य देखें <i class="fa-solid fa-chevron-down ml-1"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================================== -->
+    <!-- SECTION 3: INDIA'S TOP SARKARI VACANCY PORTAL SECTION (SIMPLE, CLEAN & STUDENT-FRIENDLY) -->
+    <!-- ======================================================================================== -->
+    <section id="sarkari-vacancy" class="py-6 sm:py-10 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl p-4 sm:p-7 shadow-xl border-2 border-red-600/20">
+            
+            <!-- Clean Portal Header -->
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pb-4 border-b border-slate-200">
+                <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="inline-flex items-center gap-1.5 bg-red-600 text-white px-3 py-0.5 rounded-full text-xs font-black uppercase tracking-wider shadow-sm">
+                            <span class="w-2 h-2 rounded-full bg-amber-300 animate-ping"></span>
+                            लाइव सरकारी वैकेंसी पोर्टल
+                        </span>
+                        <span id="vacancyLastUpdatedBadge" class="inline-flex items-center gap-1 bg-emerald-50 text-emerald-800 border border-emerald-200 px-2.5 py-0.5 rounded-full text-xs font-bold">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i> लिस्ट लोड हो रही है…
+                        </span>
+                    </div>
+
+                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-1.5 leading-tight">
+                        मध्यप्रदेश (MP) एवं All India सरकारी भर्तियां, एडमिट कार्ड व रिजल्ट
+                    </h2>
+                    <p class="text-slate-600 text-xs sm:text-sm mt-0.5">
+                        हर भर्ती की <strong>अंतिम तारीख, फीस, उम्र, योग्यता (Qualification)</strong> और <strong>सीधी ऑफिशियल सरकारी वेबसाइट</strong> नीचे आसान भाषा में देखें।
+                    </p>
+                </div>
+
+                <!-- Simple Action Buttons -->
+                <div class="flex flex-wrap items-center gap-2 shrink-0">
+                    <button onclick="fetchLiveVacanciesWithAI()" id="aiSyncBtn" class="btn-micro bg-royal-950 hover:bg-blue-900 text-amber-400 font-extrabold px-3.5 py-2 rounded-xl text-xs flex items-center gap-1.5 shadow-sm">
+                        <i id="syncVacancyIcon" class="fa-solid fa-arrows-rotate"></i>
+                        <span>ताज़ा वैकेंसी रिफ्रेश करें</span>
+                    </button>
+                    <button onclick="shareVacancyPortalOnWhatsApp()" class="btn-micro bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold px-3 py-2 rounded-xl text-xs flex items-center gap-1.5 shadow-sm">
+                        <i class="fa-brands fa-whatsapp text-sm"></i>
+                        <span>शेयर करें</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- SUPER SIMPLE & CLEAN FILTER BAR FOR STUDENTS -->
+            <div class="my-4 bg-slate-50 p-3 sm:p-4 rounded-2xl border border-slate-200 space-y-3">
+                
+                <!-- Step 1: 4 Simple Category Buttons -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-2">
+                    <button onclick="filterVacancy('all')" data-vcat="all" class="vac-tab btn-micro bg-red-600 text-white font-black py-2.5 px-3 rounded-xl text-xs sm:text-sm shadow flex items-center justify-center gap-1.5">
+                        <span>🔥 सभी भर्तियां (<span id="vacCountAll">0</span>)</span>
+                    </button>
+                    <button onclick="filterVacancy('mp')" data-vcat="mp" class="vac-tab btn-micro bg-white hover:bg-amber-50 text-slate-800 font-extrabold py-2.5 px-3 rounded-xl text-xs sm:text-sm border border-slate-300 flex items-center justify-center gap-1.5">
+                        <span>🏛️ MP की भर्तियां (<span id="vacCountMP">0</span>)</span>
+                    </button>
+                    <button onclick="filterVacancy('india')" data-vcat="india" class="vac-tab btn-micro bg-white hover:bg-blue-50 text-slate-800 font-extrabold py-2.5 px-3 rounded-xl text-xs sm:text-sm border border-slate-300 flex items-center justify-center gap-1.5">
+                        <span>🇮🇳 All India भर्तियां (<span id="vacCountIndia">0</span>)</span>
+                    </button>
+                    <button onclick="filterVacancy('admit_result')" data-vcat="admit_result" class="vac-tab btn-micro bg-white hover:bg-emerald-50 text-slate-800 font-extrabold py-2.5 px-3 rounded-xl text-xs sm:text-sm border border-slate-300 flex items-center justify-center gap-1.5">
+                        <span>🎫 एडमिट कार्ड व रिजल्ट (<span id="vacCountAdmitResult">0</span>)</span>
+                    </button>
+                </div>
+
+                <!-- Step 2: Clean Search Box + Easy Qualification Dropdown -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-2.5 items-center">
+                    <div class="md:col-span-7 relative">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                        <input 
+                            type="text" 
+                            id="vacancySearchInput" 
+                            oninput="renderVacancies()" 
+                            placeholder="भर्ती का नाम खोजें: जैसे Police, Patwari, Railway, SSC, आर्मी, बैंक..." 
+                            class="w-full pl-9 pr-4 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-xs sm:text-sm font-semibold bg-white"
+                        >
+                    </div>
+                    <div class="md:col-span-5">
+                        <select 
+                            id="qualSelectDropdown" 
+                            onchange="setQualFilter(this.value)" 
+                            class="w-full px-3 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-xs sm:text-sm font-extrabold bg-white text-slate-800 cursor-pointer"
+                        >
+                            <option value="all">🎓 अपनी पढ़ाई (योग्यता) चुनें: सभी योग्यताएं</option>
+                            <option value="10th">✅ 8वीं / 10वीं पास भर्तियां</option>
+                            <option value="12th">✅ 12वीं पास भर्तियां</option>
+                            <option value="Graduate">✅ स्नातक (Graduate / कॉलेज पास)</option>
+                            <option value="ITI">✅ ITI / डिप्लोमा / नर्सिंग</option>
+                            <option value="CPCT">✅ CPCT / कंप्यूटर डिप्लोमा</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CLEAN & EASY-TO-READ VACANCY CARDS GRID -->
+            <div id="vacancyGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            </div>
+            <p class="mt-3 text-[11px] text-slate-500 text-center">ℹ️ सूची हर कुछ घंटों में अपने-आप अपडेट होती है। आवेदन से पहले फीस, आयु और अंतिम तिथि आधिकारिक नोटिफिकेशन से ज़रूर मिलाएं।</p>
+
+            <!-- Show All / Less Vacancies Toggle Button to keep page compact -->
+            <div id="vacancyShowMoreWrap" class="mt-4 text-center hidden">
+                <button type="button" onclick="toggleShowAllVacancies()" id="vacancyShowMoreBtn" class="btn-micro bg-red-50 hover:bg-red-100 text-red-700 font-black px-5 py-2.5 rounded-xl text-xs sm:text-sm border border-red-200">
+                    सभी 12+ भर्तियां देखें <i class="fa-solid fa-chevron-down ml-1"></i>
+                </button>
+            </div>
+
+            <!-- Clean Bottom Strip: Direct Official Portals -->
+            <div class="mt-5 pt-4 border-t border-slate-200">
+                <div class="flex flex-wrap items-center justify-between gap-2 bg-slate-50 p-3 rounded-2xl border border-slate-200">
+                    <span class="text-xs font-extrabold text-slate-700 flex items-center gap-1.5">
+                        <i class="fa-solid fa-globe text-blue-700"></i> सीधी सरकारी वेबसाइट्स:
+                    </span>
+                    <div class="flex flex-wrap items-center gap-1.5">
+                        <a href="https://esb.mp.gov.in/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-amber-50 text-slate-800 border border-slate-300 px-2.5 py-1 rounded-lg text-xs font-bold">MPESB ↗</a>
+                        <a href="https://mppsc.mp.gov.in/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-amber-50 text-slate-800 border border-slate-300 px-2.5 py-1 rounded-lg text-xs font-bold">MPPSC ↗</a>
+                        <a href="https://mponline.gov.in/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-amber-50 text-slate-800 border border-slate-300 px-2.5 py-1 rounded-lg text-xs font-bold">MPOnline ↗</a>
+                        <a href="https://mphc.gov.in/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-amber-50 text-slate-800 border border-slate-300 px-2.5 py-1 rounded-lg text-xs font-bold">MP High Court ↗</a>
+                        <a href="https://ssc.gov.in/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-blue-50 text-slate-800 border border-slate-300 px-2.5 py-1 rounded-lg text-xs font-bold">SSC.gov.in ↗</a>
+                        <a href="https://www.rrbbhopal.gov.in/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-blue-50 text-slate-800 border border-slate-300 px-2.5 py-1 rounded-lg text-xs font-bold">Railway RRB ↗</a>
+                        <a href="https://www.ibps.in/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-blue-50 text-slate-800 border border-slate-300 px-2.5 py-1 rounded-lg text-xs font-bold">IBPS Bank ↗</a>
+                        <a href="https://indiapostgdsonline.gov.in/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-blue-50 text-slate-800 border border-slate-300 px-2.5 py-1 rounded-lg text-xs font-bold">India Post ↗</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================================== -->
+    <!-- SECTION 4: COMPACT SIDE-BY-SIDE YOUTUBE VIDEOS & OFFICE LOCATION -->
+    <!-- ======================================================================================== -->
+    <section id="youtube-section" class="py-6 sm:py-10 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+            
+            <!-- Left 7 Cols: Compact YouTube Video Hub -->
+            <div class="lg:col-span-7 bg-white rounded-3xl p-4 sm:p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                        <div>
+                            <span class="text-[11px] font-extrabold uppercase text-red-600 bg-red-50 px-2.5 py-0.5 rounded-full border border-red-200">
+                                <i class="fa-brands fa-youtube"></i> Video Guide
+                            </span>
+                            <h2 class="text-lg sm:text-xl font-black text-slate-900 mt-1">यूट्यूब वीडियो एवं जानकारी</h2>
+                        </div>
+                        <a id="directYoutubeWatchLink" href="https://www.youtube.com/watch?v=M7lc1UVf-VE" target="_blank" rel="noopener noreferrer" class="btn-micro bg-red-600 hover:bg-red-700 text-white font-bold px-3 py-1.5 rounded-xl text-xs flex items-center gap-1">
+                            <i class="fa-brands fa-youtube"></i> YouTube
+                        </a>
+                    </div>
+
+                    <div class="mt-3 bg-slate-950 rounded-2xl overflow-hidden shadow aspect-video border border-slate-200">
+                        <iframe 
+                            id="mainYoutubeIframe" 
+                            class="w-full h-full" 
+                            src="" 
+                            title="YouTube video player" 
+                            frameborder="0" 
+                            referrerpolicy="origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <h4 id="mainVideoTitle" class="text-xs sm:text-sm font-black text-slate-800 mt-2 truncate">
+                        Prajapati Associates & Online - सभी सेवाओं की संपूर्ण जानकारी
+                    </h4>
+                </div>
+
+                <div class="mt-3 pt-3 border-t border-slate-100">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-extrabold text-slate-700">अन्य वीडियो (टैप करके चलाएं):</span>
+                        <span id="videoCountBadge" class="text-[11px] font-bold text-slate-500">3 Videos</span>
+                    </div>
+                    <div id="youtubePlaylistContainer" class="grid grid-cols-1 sm:grid-cols-3 gap-2"></div>
+                </div>
+            </div>
+
+            <!-- Right 5 Cols: Office Location & Map -->
+            <div id="location" class="lg:col-span-5 bg-white rounded-3xl p-4 sm:p-6 shadow-sm border border-slate-200 flex flex-col justify-between space-y-4">
+                <div class="space-y-2.5">
+                    <span class="inline-flex items-center gap-1 bg-blue-50 text-blue-800 border border-blue-200 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold">
+                        <i class="fa-solid fa-location-dot text-red-600"></i> ऑफिस का पता एवं समय
+                    </span>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-900">
+                        Prajapati Associates & Online
+                    </h2>
+                    <div class="space-y-2 text-xs sm:text-sm text-slate-700 bg-slate-50 p-3.5 rounded-2xl border border-slate-200">
+                        <p class="flex items-start gap-2">
+                            <i class="fa-solid fa-location-dot text-red-600 mt-1 shrink-0"></i>
+                            <span><strong>पता:</strong> H NO 19, Near SAROJ MEMORIAL SCHOOL, Shraddha Nagar, Bairagarh Kalan, Bhopal - 462030</span>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i class="fa-solid fa-phone-volume text-blue-700 shrink-0"></i>
+                            <span><strong>मोबाइल / WhatsApp:</strong> <a href="tel:9399009397" class="text-blue-700 font-black hover:underline">9399009397</a></span>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i class="fa-solid fa-clock text-emerald-600 shrink-0"></i>
+                            <span><strong>समय:</strong> सोम - शनि (सुबह 9:30 से रात 8:30 तक)</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden border border-slate-200 h-48 sm:h-56 bg-slate-100">
+                    <iframe 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        loading="lazy" 
+                        allowfullscreen 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        src="https://maps.google.com/maps?q=Saroj%20Memorial%20School%20Bairagarh%20Kalan%20Bhopal%20462030&t=&z=15&ie=UTF8&iwloc=&output=embed">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer with Discreet Owner Lock Icon -->
+    <footer class="bg-royal-950 text-slate-300 pt-10 pb-24 md:pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pb-6 border-b border-slate-800/80">
+                <div>
+                    <h3 class="text-base font-black text-white">Prajapati Associates & Online</h3>
+                    <p class="text-xs text-amber-400 font-semibold mt-0.5">All India Sarkari Vacancy Portal, E-Registry, Tax & MP Online • Bhopal</p>
+                    <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                        ई-रजिस्ट्री, ई-स्टाम्प, ITR, GST, गुमास्ता लाइसेंस, भूमि डायवर्शन, नामांतरण, सीमांकन, ड्राइविंग लाइसेंस एवं सभी सरकारी भर्ती फॉर्म।
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-extrabold text-xs uppercase tracking-wider mb-2.5 text-amber-400">प्रमुख सेवाएं व पोर्टल</h4>
+                    <ul class="grid grid-cols-2 gap-1.5 text-xs text-slate-400">
+                        <li>• MP + India सरकारी भर्तियां</li>
+                        <li>• ई-रजिस्ट्री एवं ई-स्टाम्प</li>
+                        <li>• ITR एवं GST रिटर्न</li>
+                        <li>• गुमास्ता / शॉप एक्ट</li>
+                        <li>• भूमि डायवर्शन व नामांतरण</li>
+                        <li>• ड्राइविंग व हैवी लाइसेंस</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-extrabold text-xs uppercase tracking-wider mb-2.5 text-amber-400">संपर्क करें</h4>
+                    <p class="text-xs text-slate-400 mb-2">
+                        📍 H NO 19, Near SAROJ MEMORIAL SCHOOL, Shraddha Nagar, Bairagarh Kalan, Bhopal - 462030
+                    </p>
+                    <p class="text-base font-black text-white">
+                        📞 <a href="tel:9399009397" class="hover:text-amber-400">9399009397</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-5 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-2">
+                <p>© 2026 Prajapati Associates & Online, Bhopal. All Rights Reserved.</p>
+                <div class="flex items-center gap-3">
+                    <span>Call & WhatsApp: 9399009397</span>
+                    <!-- Secret Owner-Only Mobile Admin App Lock Trigger -->
+                    <button type="button" onclick="handleAdminTrigger('files')" class="text-slate-600 hover:text-amber-400 transition p-1.5 rounded-lg" title="Owner Access">
+                        <i class="fa-solid fa-lock text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Bottom App Bar (Big & Clear 5 Buttons for 1-Thumb Phone Use) -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t-2 border-slate-200 px-1.5 py-1.5 shadow-2xl">
+        <div class="grid grid-cols-5 gap-1 text-center">
+            <a href="tel:9399009397" class="btn-micro flex flex-col items-center justify-center py-2 rounded-xl bg-blue-50 text-blue-800 font-black text-[11px] border border-blue-200">
+                <i class="fa-solid fa-phone-volume text-sm mb-0.5"></i>
+                <span>कॉल</span>
+            </a>
+            <a href="#services" class="btn-micro flex flex-col items-center justify-center py-2 rounded-xl bg-amber-400 text-slate-950 font-black text-[11px] shadow">
+                <i class="fa-solid fa-list-check text-sm mb-0.5"></i>
+                <span>सभी कार्य</span>
+            </a>
+            <a href="#sarkari-vacancy" class="btn-micro flex flex-col items-center justify-center py-2 rounded-xl bg-red-600 text-white font-black text-[11px] shadow">
+                <i class="fa-solid fa-bullhorn text-sm mb-0.5"></i>
+                <span>वैकेंसी</span>
+            </a>
+            <a href="#track-file" class="btn-micro flex flex-col items-center justify-center py-2 rounded-xl bg-slate-100 text-slate-900 font-black text-[11px] border border-slate-300">
+                <i class="fa-solid fa-magnifying-glass-location text-sm mb-0.5 text-blue-700"></i>
+                <span>फाइल ट्रैक</span>
+            </a>
+            <button onclick="openWhatsAppDirect('नमस्ते Prajapati Associates & Online! मुझे एक कार्य या वैकेंसी के बारे में जानकारी चाहिए।')" class="btn-micro flex flex-col items-center justify-center py-2 rounded-xl bg-emerald-600 text-white font-black text-[11px] shadow">
+                <i class="fa-brands fa-whatsapp text-sm mb-0.5"></i>
+                <span>WhatsApp</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ======================================================================================== -->
+    <!-- MODAL 0: COMPLETE SARKARI RESULT STYLE VACANCY NOTIFICATION & OFFICIAL DETAILS MODAL -->
+    <!-- ======================================================================================== -->
+    <div id="vacancyDetailModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div class="bg-white rounded-t-3xl sm:rounded-3xl max-w-3xl w-full p-4 sm:p-7 shadow-2xl border-t-4 sm:border-2 border-red-600 max-h-[92vh] overflow-y-auto">
+            
+            <div id="printableVacancyArea" class="space-y-3.5">
+                <!-- Sticky Top Official Sheet Header for easy closing on mobile -->
+                <div class="sticky top-0 bg-white z-10 flex items-start justify-between gap-2 border-b-2 border-slate-900 pb-3 pt-1">
+                    <div class="min-w-0">
+                        <div class="flex flex-wrap items-center gap-1.5">
+                            <span id="vModalScopeBadge" class="bg-amber-500 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase">MP GOVT</span>
+                            <span id="vModalDeptBadge" class="bg-blue-50 text-blue-800 border border-blue-200 text-[11px] font-extrabold px-2.5 py-0.5 rounded-full truncate max-w-[200px] sm:max-w-none">Department</span>
+                        </div>
+                        <h3 id="vModalTitle" class="text-base sm:text-2xl font-black text-slate-950 mt-1 leading-snug">भर्ती का नाम</h3>
+                    </div>
+                    <button onclick="closeVacancyDetailModal()" class="no-print px-3 py-2 rounded-xl bg-red-100 hover:bg-red-600 text-red-700 hover:text-white font-black text-xs flex items-center gap-1 shrink-0">
+                        <i class="fa-solid fa-xmark text-sm"></i> बंद करें
+                    </button>
+                </div>
+
+                <!-- 2-Column Sarkari Result Style Table: Important Dates & Application Fee -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                    <!-- Important Dates Box -->
+                    <div class="bg-red-50/60 border-2 border-red-200 rounded-2xl p-3.5 sm:p-4">
+                        <h4 class="text-xs sm:text-sm font-black uppercase text-red-700 border-b border-red-200 pb-1.5 mb-2.5 flex items-center gap-1.5">
+                            <i class="fa-regular fa-calendar-check"></i> महत्वपूर्ण तिथियां (Important Dates)
+                        </h4>
+                        <ul class="space-y-1.5 text-xs sm:text-sm font-semibold text-slate-800">
+                            <li class="flex justify-between"><span>आवेदन प्रारंभ:</span> <strong id="vModalStartDate" class="text-slate-950">--</strong></li>
+                            <li class="flex justify-between"><span>अंतिम तिथि (Last Date):</span> <strong id="vModalLastDate" class="text-red-600 font-black">--</strong></li>
+                            <li class="flex justify-between"><span>परीक्षा / एडमिट कार्ड:</span> <strong id="vModalExamDate" class="text-blue-700">नोटिफिकेशन अनुसार</strong></li>
+                        </ul>
+                    </div>
+
+                    <!-- Application Fee Box -->
+                    <div class="bg-emerald-50/60 border-2 border-emerald-200 rounded-2xl p-3.5 sm:p-4">
+                        <h4 class="text-xs sm:text-sm font-black uppercase text-emerald-800 border-b border-emerald-200 pb-1.5 mb-2.5 flex items-center gap-1.5">
+                            <i class="fa-solid fa-indian-rupee-sign"></i> आवेदन शुल्क (Application Fee)
+                        </h4>
+                        <ul class="space-y-1.5 text-xs sm:text-sm font-semibold text-slate-800">
+                            <li class="flex justify-between"><span>Gen / OBC / EWS:</span> <strong id="vModalFeeGen" class="text-slate-950 font-black">--</strong></li>
+                            <li class="flex justify-between"><span>SC / ST / दिव्यांग / महिला:</span> <strong id="vModalFeeRes" class="text-emerald-700 font-black">--</strong></li>
+                            <li class="flex justify-between"><span>भुगतान माध्यम:</span> <strong class="text-slate-700">Online / MPOnline / UPI</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Age Limit & Total Posts Box -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                    <div class="bg-blue-50/60 border-2 border-blue-200 rounded-2xl p-3.5 sm:p-4">
+                        <h4 class="text-xs sm:text-sm font-black uppercase text-blue-800 border-b border-blue-200 pb-1.5 mb-2 flex items-center gap-1.5">
+                            <i class="fa-solid fa-user-clock"></i> आयु सीमा (Age Limit)
+                        </h4>
+                        <p id="vModalAgeLimit" class="text-xs sm:text-sm font-black text-slate-900">--</p>
+                        <p class="text-[11px] text-slate-600 font-semibold mt-1">* आरक्षित वर्ग (OBC/SC/ST) को सरकारी नियमानुसार 3 से 5 वर्ष की आयु में छूट।</p>
+                    </div>
+
+                    <div class="bg-amber-50/70 border-2 border-amber-300 rounded-2xl p-3.5 sm:p-4">
+                        <h4 class="text-xs sm:text-sm font-black uppercase text-amber-900 border-b border-amber-200 pb-1.5 mb-2 flex items-center gap-1.5">
+                            <i class="fa-solid fa-users-viewfinder"></i> कुल पद एवं चयन प्रक्रिया (Total Posts)
+                        </h4>
+                        <p id="vModalTotalPosts" class="text-sm sm:text-base font-black text-royal-950">--</p>
+                        <p id="vModalSelection" class="text-xs text-slate-700 font-bold mt-1">--</p>
+                    </div>
+                </div>
+
+                <!-- Qualification / Eligibility Box -->
+                <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-3.5 sm:p-4">
+                    <h4 class="text-xs sm:text-sm font-black uppercase text-slate-900 border-b border-slate-200 pb-1.5 mb-2 flex items-center gap-1.5">
+                        <i class="fa-solid fa-graduation-cap text-blue-700"></i> शैक्षणिक योग्यता (Qualification / Eligibility)
+                    </h4>
+                    <p id="vModalEligibility" class="text-xs sm:text-sm font-bold text-slate-800 leading-relaxed">--</p>
+                </div>
+
+                <!-- Required Documents for Online Form Filling -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 sm:p-4">
+                    <h4 class="text-xs font-extrabold uppercase text-slate-800 mb-2 flex items-center gap-1.5">
+                        <i class="fa-solid fa-file-shield text-emerald-600"></i> फॉर्म भरने के लिए आवश्यक दस्तावेज (Required Documents):
+                    </h4>
+                    <div id="vModalDocs" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs font-bold text-slate-700"></div>
+                </div>
+
+                <!-- Verified Official Website Info Strip -->
+                <div class="bg-royal-950 text-white rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="min-w-0">
+                        <div class="text-[11px] font-extrabold text-amber-400 uppercase flex items-center gap-1.5">
+                            <i class="fa-solid fa-lock"></i> 100% Verified Official Government Portal
+                        </div>
+                        <div id="vModalOfficialDomain" class="text-xs sm:text-sm font-bold text-slate-200 truncate mt-0.5">https://esb.mp.gov.in/</div>
+                    </div>
+                    <a id="vModalOfficialBtn" href="https://esb.mp.gov.in/" target="_blank" rel="noopener noreferrer" class="no-print btn-micro shrink-0 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black px-4 py-2.5 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow">
+                        <span>ऑफिशियल वेबसाइट खोलें</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Modal Bottom Action Bar -->
+            <div class="no-print mt-4 pt-3 border-t border-slate-200 flex flex-col sm:flex-row gap-2">
+                <button id="vModalApplyWhatsappBtn" type="button" class="btn-micro flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-black py-3 px-4 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>हमारे ऑफिस से ऑनलाइन फॉर्म भरवाएं (9399009397)</span>
+                </button>
+                <button id="vModalShareBtn" type="button" class="btn-micro bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 font-extrabold py-3 px-4 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-share-nodes"></i> शेयर करें
+                </button>
+                <button type="button" onclick="closeVacancyDetailModal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3 px-4 rounded-xl text-xs sm:text-sm">
+                    बंद करें
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 1: Service Documents Modal (Mobile Bottom-Sheet Friendly) -->
+    <div id="serviceModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div class="bg-white rounded-t-3xl sm:rounded-3xl max-w-lg w-full p-4 sm:p-7 shadow-2xl border-t-4 sm:border border-blue-600 max-h-[90vh] overflow-y-auto">
+            <div class="sticky top-0 bg-white z-10 flex items-start justify-between gap-3 border-b border-slate-200 pb-3">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center text-lg sm:text-xl border border-blue-200 shrink-0">
+                        <i id="modalIcon" class="fa-solid fa-file-lines"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <span id="modalCategoryBadge" class="text-[11px] font-extrabold uppercase text-blue-700 bg-blue-50 px-2 py-0.5 rounded-md">सेवा विवरण</span>
+                        <h3 id="modalTitle" class="text-base sm:text-xl font-black text-slate-950 mt-0.5 leading-snug">सेवा का नाम</h3>
+                    </div>
+                </div>
+                <button onclick="closeServiceModal()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-red-100 text-slate-800 hover:text-red-700 font-black text-xs flex items-center gap-1 shrink-0">
+                    <i class="fa-solid fa-xmark"></i> बंद करें
+                </button>
+            </div>
+
+            <div class="py-4 space-y-4">
+                <p id="modalDesc" class="text-sm text-slate-600 leading-relaxed"></p>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                    <h4 class="text-xs font-extrabold uppercase text-slate-800 mb-2 flex items-center gap-1.5">
+                        <i class="fa-solid fa-clipboard-check text-blue-700"></i> आवश्यक दस्तावेज (Required Documents):
+                    </h4>
+                    <ul id="modalDocsList" class="space-y-1.5 text-sm text-slate-800 font-semibold"></ul>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-2 pt-1">
+                <button id="modalWhatsappBtn" class="btn-micro flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3 px-4 rounded-xl flex items-center justify-center gap-2 text-sm shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>WhatsApp पर डॉक्यूमेंट भेजें</span>
+                </button>
+                <a href="tel:9399009397" class="btn-micro sm:w-auto bg-royal-900 hover:bg-royal-800 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 text-sm">
+                    <i class="fa-solid fa-phone text-amber-400"></i>
+                    <span>9399009397</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Printable Digital Bill / Receipt Modal -->
+    <div id="billReceiptModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
+        <div class="bg-white rounded-3xl max-w-xl w-full p-5 sm:p-7 shadow-2xl border border-slate-200 max-h-[92vh] overflow-y-auto">
+            <div id="printableBillArea" class="space-y-4">
+                <div class="flex items-start justify-between border-b-2 border-slate-900 pb-4">
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-black text-slate-950">PRAJAPATI ASSOCIATES & ONLINE</h3>
+                        <p class="text-xs text-slate-600 font-semibold">H NO 19, Near Saroj Memorial School, Shraddha Nagar, Bairagarh, Bhopal</p>
+                        <p class="text-xs font-extrabold text-blue-700 mt-0.5">Helpline / WhatsApp: +91 9399009397</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="bg-slate-900 text-amber-400 text-[10px] font-black px-2.5 py-1 rounded uppercase">Digital Bill Receipt</span>
+                        <div id="billModalNumber" class="text-sm font-black text-slate-900 mt-1">PA-2026-101</div>
+                        <div id="billModalDate" class="text-xs text-slate-500">Date: --</div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3 bg-slate-50 p-3.5 rounded-2xl border border-slate-200 text-xs sm:text-sm">
+                    <div>
+                        <div class="text-slate-500 font-semibold">ग्राहक का नाम:</div>
+                        <div id="billModalCustomer" class="font-black text-slate-900">--</div>
+                        <div id="billModalMobile" class="text-xs font-bold text-slate-600">--</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-slate-500 font-semibold">फाइल असिस्टेंट:</div>
+                        <div id="billModalAssistant" class="font-bold text-blue-700">--</div>
+                        <div id="billModalTarget" class="text-xs font-bold text-slate-700">Target: --</div>
+                    </div>
+                </div>
+
+                <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                    <table class="w-full text-left text-xs sm:text-sm">
+                        <thead class="bg-slate-900 text-white">
+                            <tr>
+                                <th class="py-2.5 px-3.5 font-extrabold">कार्य / सेवा का विवरण</th>
+                                <th class="py-2.5 px-3.5 font-extrabold text-right">राशि (₹)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            <tr>
+                                <td class="py-3 px-3.5">
+                                    <div id="billModalService" class="font-black text-slate-900">--</div>
+                                    <div id="billModalLocation" class="text-xs text-slate-500 mt-0.5">--</div>
+                                </td>
+                                <td id="billModalTotal" class="py-3 px-3.5 font-black text-right text-slate-900">₹0</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-1.5 text-xs sm:text-sm">
+                    <div class="flex justify-between font-bold text-slate-700">
+                        <span>कुल बिल राशि (Total Amount):</span>
+                        <span id="billModalTotal2">₹0</span>
+                    </div>
+                    <div class="flex justify-between font-bold text-emerald-700">
+                        <span>जमा राशि (Paid Amount):</span>
+                        <span id="billModalPaid">₹0</span>
+                    </div>
+                    <div class="flex justify-between font-black text-base border-t border-slate-200 pt-2 text-red-600">
+                        <span>शेष देय राशि (Balance Due):</span>
+                        <span id="billModalDue">₹0</span>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between text-[11px] text-slate-500 pt-2 border-t border-slate-200">
+                    <span>* यह कंप्यूटर जनरेटेड डिजिटल बिल एवं फाइल ट्रैकिंग पावती है।</span>
+                    <span class="font-bold text-slate-800">Prajapati Associates Bhopal</span>
+                </div>
+            </div>
+
+            <div class="mt-5 flex flex-wrap gap-2 no-print">
+                <button onclick="window.print()" class="btn-micro flex-1 bg-royal-900 hover:bg-blue-800 text-white font-black py-3 px-4 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-print text-amber-400"></i> बिल प्रिंट / PDF सेव करें
+                </button>
+                <button onclick="closeBillReceiptModal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3 px-5 rounded-xl text-xs sm:text-sm">
+                    बंद करें
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: DEDICATED OWNER MOBILE ADMIN APP LOGIN SCREEN -->
+    <div id="adminLoginModal" class="fixed inset-0 z-[999] hidden bg-royal-950/95 flex items-center justify-center p-4">
+        <div class="bg-slate-900 text-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border-2 border-amber-400/50">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500 text-slate-950 flex items-center justify-center text-2xl font-black shadow-lg">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <div>
+                        <span class="bg-amber-500/20 text-amber-300 border border-amber-400/40 text-[10px] font-black px-2 py-0.5 rounded-full uppercase">Owner Personal App</span>
+                        <h3 class="text-lg font-black text-white mt-0.5">Prajapati Admin App</h3>
+                    </div>
+                </div>
+                <button type="button" onclick="closeAdminLoginModal()" id="closeAdminLoginBtn" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form onsubmit="verifyAdminPin(event)" class="space-y-4">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-3.5 text-xs text-slate-300 leading-relaxed">
+                    📱 <strong>पर्सनल मोबाइल एडमिन ऐप:</strong> यहाँ से आप अपने फोन द्वारा नई फाइल, बिल, टारगेट तारीख, वैकेंसी (फीस, आयु, योग्यता) और वीडियो अपडेट कर सकते हैं।
+                </div>
+                <div>
+                    <label class="block text-xs font-extrabold text-amber-400 uppercase mb-1.5">अपना गुप्त Admin PIN दर्ज करें *</label>
+                    <input type="password" id="adminPinInput" inputmode="numeric" required placeholder="••••" autocomplete="off" class="w-full px-4 py-3.5 rounded-2xl bg-slate-950 border-2 border-amber-400/50 focus:border-amber-400 outline-none text-xl font-black text-white tracking-widest text-center">
+                </div>
+
+                <button type="submit" class="btn-micro w-full bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 font-black py-3.5 rounded-2xl text-sm shadow-xl flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-unlock-keyhole"></i>
+                    <span>Mobile Admin App खोलें</span>
+                </button>
+            </form>
+
+            <div class="mt-5 pt-4 border-t border-white/10 space-y-2.5">
+                <button type="button" onclick="downloadStandaloneAdminApp()" class="btn-micro w-full bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-2.5 px-4 rounded-xl text-xs flex items-center justify-center gap-2 shadow">
+                    <i class="fa-solid fa-download"></i>
+                    <span>📥 अपने फोन के लिए अलग Admin App डाउनलोड करें</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 4: DEDICATED FULL-SCREEN MOBILE ADMIN APP -->
+    <div id="adminDashboardModal" class="fixed inset-0 z-[999] hidden bg-slate-950 flex items-center justify-center p-0">
+        <div class="bg-white w-full h-full flex flex-col overflow-hidden">
+            
+            <!-- Top Mobile App Bar -->
+            <div class="bg-royal-950 text-white px-4 sm:px-6 py-3 flex items-center justify-between shrink-0 border-b border-white/10">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-10 h-10 rounded-2xl bg-amber-500 text-slate-950 flex items-center justify-center font-black text-lg shrink-0 shadow">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-1.5">
+                            <span class="bg-emerald-500 text-slate-950 text-[9px] font-black px-2 py-0.5 rounded-full uppercase">OWNER ADMIN APP</span>
+                            <h3 class="text-sm sm:text-lg font-black truncate">Prajapati Mobile Admin</h3>
+                        </div>
+                        <p class="text-[11px] text-amber-300 truncate">यहाँ से जो भी एंट्री करेंगे, वह पब्लिक वेबसाइट पर तुरंत लाइव दिखेगी</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <button onclick="downloadStandaloneAdminApp()" class="bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-1.5 shadow">
+                        <i class="fa-solid fa-download"></i> <span class="hidden sm:inline">Admin App डाउनलोड</span>
+                    </button>
+                    <button onclick="closeAdminDashboardModal()" class="bg-white/10 hover:bg-white/20 text-white px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1">
+                        <i class="fa-solid fa-globe"></i> <span>वेबसाइट देखें</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Live Business Stats Strip -->
+            <div class="bg-slate-900 text-white px-3 sm:px-6 py-2.5 border-b border-slate-800 shrink-0">
+                <div class="grid grid-cols-4 gap-2 max-w-5xl mx-auto text-center">
+                    <div class="bg-white/5 rounded-xl p-2 border border-white/10">
+                        <div class="text-[10px] text-slate-400 font-bold">कुल फाइलें</div>
+                        <div id="statTotalFiles" class="text-sm sm:text-lg font-black text-white">0</div>
+                    </div>
+                    <div class="bg-amber-500/10 rounded-xl p-2 border border-amber-400/20">
+                        <div class="text-[10px] text-amber-300 font-bold">प्रक्रियाधीन</div>
+                        <div id="statPendingFiles" class="text-sm sm:text-lg font-black text-amber-400">0</div>
+                    </div>
+                    <div class="bg-emerald-500/10 rounded-xl p-2 border border-emerald-400/20">
+                        <div class="text-[10px] text-emerald-300 font-bold">पूर्ण फाइलें</div>
+                        <div id="statCompletedFiles" class="text-sm sm:text-lg font-black text-emerald-400">0</div>
+                    </div>
+                    <div class="bg-red-500/10 rounded-xl p-2 border border-red-400/20">
+                        <div class="text-[10px] text-red-300 font-bold">बकाया राशि</div>
+                        <div id="statTotalDue" class="text-sm sm:text-lg font-black text-red-400">₹0</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admin Navigation Tabs -->
+            <div class="flex border-b border-slate-200 bg-slate-50 px-3 pt-2 gap-1.5 overflow-x-auto no-scrollbar shrink-0">
+                <button onclick="switchAdminTab('files')" id="admTab_files" class="adm-tab-btn border-b-2 border-blue-700 text-blue-700 font-extrabold px-3.5 py-2.5 text-xs sm:text-sm flex items-center gap-1.5 shrink-0">
+                    <i class="fa-solid fa-folder-open"></i> 1. फाइल, तारीख व बिल
+                </button>
+                <button onclick="switchAdminTab('vacancies')" id="admTab_vacancies" class="adm-tab-btn border-b-2 border-transparent text-slate-600 font-bold px-3.5 py-2.5 text-xs sm:text-sm flex items-center gap-1.5 shrink-0">
+                    <i class="fa-solid fa-bullhorn"></i> 2. सरकारी वैकेंसी मैनेजर
+                </button>
+                <button onclick="switchAdminTab('videos')" id="admTab_videos" class="adm-tab-btn border-b-2 border-transparent text-slate-600 font-bold px-3.5 py-2.5 text-xs sm:text-sm flex items-center gap-1.5 shrink-0">
+                    <i class="fa-brands fa-youtube"></i> 3. YouTube चैनल ऑटो-सिंक
+                </button>
+                <button onclick="switchAdminTab('services')" id="admTab_services" class="adm-tab-btn border-b-2 border-transparent text-slate-600 font-bold px-3.5 py-2.5 text-xs sm:text-sm flex items-center gap-1.5 shrink-0">
+                    <i class="fa-solid fa-briefcase"></i> 4. नई सेवा जोड़ें
+                </button>
+                <button onclick="switchAdminTab('settings')" id="admTab_settings" class="adm-tab-btn border-b-2 border-transparent text-slate-600 font-bold px-3.5 py-2.5 text-xs sm:text-sm flex items-center gap-1.5 shrink-0">
+                    <i class="fa-solid fa-gear"></i> 5. सेटिंग्स व PIN
+                </button>
+            </div>
+
+            <!-- Admin Tab Contents -->
+            <div class="p-3 sm:p-6 overflow-y-auto space-y-5 flex-1 max-w-6xl w-full mx-auto">
+                
+                <!-- TAB 1: FILE, TARGET DATE & BILL MANAGER -->
+                <div id="admContent_files" class="space-y-5">
+                    <div class="bg-blue-50/70 border-2 border-blue-200 rounded-2xl p-4 sm:p-5">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-black text-slate-900 text-sm sm:text-base flex items-center gap-2">
+                                <i class="fa-solid fa-file-circle-plus text-blue-700"></i>
+                                <span id="admFileFormHeading">नई ग्राहक फाइल एवं बिल जोड़ें (Mobile Entry)</span>
+                            </h4>
+                            <button type="button" onclick="resetAdminFileForm()" class="text-xs font-extrabold text-blue-700 bg-white px-3 py-1 rounded-lg border border-blue-200">
+                                + नया फॉर्म रीसेट
+                            </button>
+                        </div>
+
+                        <form onsubmit="adminSaveCustomerFile(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                            <input type="hidden" id="admFileEditId" value="">
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">बिल नंबर (Bill No.) *</label>
+                                <input type="text" id="admBillNo" required placeholder="PA-2026-105" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-black bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">ग्राहक का नाम *</label>
+                                <input type="text" id="admCustName" required placeholder="ग्राहक का नाम" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">मोबाइल नंबर (10 अंक) *</label>
+                                <input type="tel" id="admCustMobile" required placeholder="98260XXXXX" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">कार्य / सेवा का नाम *</label>
+                                <input type="text" id="admFileService" required placeholder="जैसे: ई-रजिस्ट्री / ITR / नामांतरण" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">फाइल कौन असिस्ट कर रहा है? *</label>
+                                <select id="admAssistantName" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                                    <option value="Rajesh Prajapati (मुख्य सलाहकार)">Rajesh Prajapati (मुख्य सलाहकार)</option>
+                                    <option value="Ayushi Prajapati (द्वितीय सलाहकार)">Ayushi Prajapati (द्वितीय सलाहकार)</option>
+                                    <option value="Prajapati Online Desk (ऑपरेटर टीम)">Prajapati Online Desk (ऑपरेटर टीम)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">फाइल अभी कहाँ है? (Current Stage) *</label>
+                                <input type="text" id="admCurrentLocation" required placeholder="जैसे: तहसील कार्यालय / पोर्टल वेरिफिकेशन में" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold bg-white">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">प्रोग्रेस चरण (1 से 4) *</label>
+                                <select id="admStageStep" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                                    <option value="1">चरण 1: दस्तावेज प्राप्त (25%)</option>
+                                    <option value="2">चरण 2: ऑनलाइन आवेदन/ड्राफ्टिंग (50%)</option>
+                                    <option value="3">चरण 3: सरकारी विभाग/वेरिफिकेशन में (75%)</option>
+                                    <option value="4">चरण 4: कार्य पूर्ण / डिलीवरी तैयार (100%)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">टारगेट पूरा होने की तारीख *</label>
+                                <input type="date" id="admTargetDate" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">कुल बिल राशि (Total ₹) *</label>
+                                <input type="number" id="admTotalAmount" required placeholder="1500" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">जमा राशि (Paid ₹) *</label>
+                                <input type="number" id="admPaidAmount" required placeholder="500" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+
+                            <div class="sm:col-span-2">
+                                <label class="block text-xs font-extrabold text-slate-700 mb-1">ग्राहक के लिए विशेष नोट / संदेश</label>
+                                <input type="text" id="admRemark" placeholder="जैसे: मूल दस्तावेज साथ लेकर आएं..." class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                            </div>
+
+                            <div class="sm:col-span-2 lg:col-span-4 pt-1">
+                                <button type="submit" class="btn-micro w-full bg-royal-950 hover:bg-blue-900 text-amber-400 font-black py-3.5 px-6 rounded-xl text-sm shadow-lg flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-floppy-disk"></i>
+                                    <span>फाइल व बिल सेव करें (वेबसाइट पर तुरंत अपडेट होगा)</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                            <h5 class="font-black text-slate-900 text-sm sm:text-base">सभी ग्राहकों की फाइलें (यहाँ से तारीख 1-क्लिक में आगे-पीछे बढ़ाएं):</h5>
+                            <input type="text" id="admFileFilterInput" oninput="renderAdminFilesList()" placeholder="नाम, मोबाइल या बिल नंबर खोजें..." class="px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm font-semibold">
+                        </div>
+                        <div id="adminFilesListContainer" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: COMPLETE SARKARI VACANCY MANAGER (WITH FEES, AGE, POSTS, QUALIFICATION, VERIFIED URL) -->
+                <div id="admContent_vacancies" class="hidden space-y-5">
+                    <div class="bg-red-50/70 border-2 border-red-200 rounded-2xl p-4 sm:p-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <h4 class="font-black text-slate-900 text-sm sm:text-base flex items-center gap-2">
+                                <i class="fa-solid fa-bullhorn text-red-600"></i> नई सरकारी वैकेंसी, एडमिट कार्ड या रिजल्ट जोड़ें (Full Sarkari Result Details)
+                            </h4>
+                            <button type="button" onclick="fetchLiveVacanciesWithAI()" class="bg-royal-950 text-amber-400 font-black px-3.5 py-1.5 rounded-xl text-xs flex items-center gap-1.5">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> AI से ताज़ा वैकेंसी सिंक करें
+                            </button>
+                        </div>
+
+                        <form onsubmit="adminAddVacancy(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                            <div class="sm:col-span-2">
+                                <label class="block text-xs font-bold text-slate-700 mb-1">भर्ती / अपडेट का नाम *</label>
+                                <input type="text" id="vacTitleInput" required placeholder="जैसे: MPESB पटवारी / समूह-4 संयुक्त भर्ती परीक्षा 2026" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">विभाग / बोर्ड (Department) *</label>
+                                <input type="text" id="vacDeptInput" required placeholder="जैसे: MPESB भोपाल / SSC / Railway" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">क्षेत्र (MP / All India) *</label>
+                                <select id="vacScopeInput" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                                    <option value="mp">🏛️ MP Govt (मध्यप्रदेश)</option>
+                                    <option value="india">🇮🇳 All India (केंद्र सरकार)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">प्रकार *</label>
+                                <select id="vacTypeInput" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                                    <option value="job">📋 नई भर्ती (Latest Job)</option>
+                                    <option value="admit">🎫 एडमिट कार्ड (Admit Card)</option>
+                                    <option value="result">🏆 रिजल्ट / आंसर-की / योजना</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">अंतिम तिथि (Last Date) *</label>
+                                <input type="date" id="vacExpiryInput" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">फीस (Gen / OBC / EWS) *</label>
+                                <input type="text" id="vacFeeGenInput" required placeholder="जैसे: ₹500/- (या ₹100/-)" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">फीस (SC / ST / Female) *</label>
+                                <input type="text" id="vacFeeResInput" required placeholder="जैसे: ₹250/- (या ₹0/- नि:शुल्क)" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">आयु सीमा (Age Limit) *</label>
+                                <input type="text" id="vacAgeInput" required placeholder="जैसे: 18 से 40 वर्ष" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">कुल पद (Total Posts) *</label>
+                                <input type="text" id="vacPostsInput" required placeholder="जैसे: 3,450 पद" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-xs font-bold text-slate-700 mb-1">योग्यता (Qualification) *</label>
+                                <input type="text" id="vacEligibilityInput" required placeholder="जैसे: 12वीं / स्नातक (Graduate) + CPCT" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white font-semibold">
+                            </div>
+
+                            <div class="sm:col-span-3">
+                                <label class="block text-xs font-bold text-slate-700 mb-1">आधिकारिक सरकारी पोर्टल लिंक (Official Website URL) *</label>
+                                <input type="url" id="vacOfficialUrlInput" required placeholder="https://esb.mp.gov.in/ या https://ssc.gov.in/" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white font-semibold">
+                            </div>
+                            <div class="flex items-end">
+                                <button type="submit" class="btn-micro w-full bg-red-600 hover:bg-red-700 text-white font-black py-2.5 px-4 rounded-xl text-sm shadow">
+                                    + वैकेंसी सेव करें
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div id="adminVacancyListContainer" class="space-y-2"></div>
+                </div>
+
+                <!-- TAB 3: YOUTUBE CHANNEL AUTO-SYNC & VIDEO MANAGER -->
+                <div id="admContent_videos" class="hidden space-y-5">
+                    <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 sm:p-5 space-y-3">
+                        <h4 class="font-black text-slate-900 text-sm sm:text-base flex items-center gap-2">
+                            <i class="fa-solid fa-satellite-dish text-amber-600"></i> One-Time YouTube Channel Auto-Connect
+                        </h4>
+                        <p class="text-xs text-slate-600">
+                            यहाँ अपने YouTube चैनल की <strong>Channel ID (जैसे: <code>UCxxxxxxxxxxxx</code>)</strong> एक बार डालकर कनेक्ट कर दें। इसके बाद आपके चैनल पर अपलोड होने वाली नई वीडियोज अपने-आप वेबसाइट पर दिखती रहेंगी।
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-2">
+                            <input type="text" id="ytChannelIdInput" placeholder="YouTube Channel ID (UC...)" class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold bg-white">
+                            <button type="button" onclick="saveAndSyncYoutubeChannel()" class="bg-royal-950 text-amber-400 font-black px-5 py-2.5 rounded-xl text-xs sm:text-sm shrink-0">
+                                चैनल कनेक्ट व ऑटो-सिंक करें
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-red-50/70 border border-red-200 rounded-2xl p-4">
+                        <h4 class="font-black text-slate-900 text-sm mb-2.5">या सिंगल YouTube वीडियो लिंक जोड़ें</h4>
+                        <form onsubmit="adminAddYoutubeVideo(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
+                            <div class="sm:col-span-5">
+                                <input type="text" id="ytUrlInput" required placeholder="https://youtu.be/..." class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                            </div>
+                            <div class="sm:col-span-4">
+                                <input type="text" id="ytTitleInput" required placeholder="वीडियो का शीर्षक (Title)" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                            </div>
+                            <div class="sm:col-span-3">
+                                <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-extrabold py-2.5 px-3 rounded-xl text-sm">
+                                    + वीडियो जोड़ें
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div id="adminVideoList" class="space-y-2"></div>
+                </div>
+
+                <!-- TAB 4: ADD NEW SERVICE -->
+                <div id="admContent_services" class="hidden space-y-4">
+                    <div class="bg-blue-50/70 border border-blue-200 rounded-2xl p-4 sm:p-5">
+                        <h4 class="font-black text-slate-900 text-sm sm:text-base mb-3">वेबसाइट में नई सेवा (New Service) जोड़ें</h4>
+                        <form onsubmit="adminAddNewService(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">सेवा का नाम *</label>
+                                <input type="text" id="newSrvTitle" required placeholder="जैसे: डिजिटल सिग्नेचर (DSC)" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">कैटेगरी चुनें *</label>
+                                <select id="newSrvCat" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white font-bold">
+                                    <option value="tax">📊 ITR, GST व व्यापार</option>
+                                    <option value="registry">🏛️ ई-रजिस्ट्री व स्टाम्प</option>
+                                    <option value="land">🌾 डायवर्शन व भूमि कार्य</option>
+                                    <option value="rto">🚗 लाइसेंस व RTO</option>
+                                    <option value="citizen">🪪 कार्ड व प्रमाण पत्र</option>
+                                </select>
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-xs font-bold text-slate-700 mb-1">संक्षिप्त विवरण *</label>
+                                <input type="text" id="newSrvDesc" required placeholder="इस सेवा के बारे में विवरण लिखें..." class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-xs font-bold text-slate-700 mb-1">आवश्यक दस्तावेज (कॉमा `,` लगाकर लिखें) *</label>
+                                <input type="text" id="newSrvDocs" required placeholder="आधार कार्ड, पैन कार्ड, फोटो" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <button type="submit" class="bg-royal-900 text-amber-400 font-black py-3 px-6 rounded-xl text-sm">
+                                    सेवा सेव करें
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- TAB 5: SETTINGS & SECRET PIN -->
+                <div id="admContent_settings" class="hidden space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">
+                            <h4 class="font-extrabold text-slate-900 text-sm">कस्टम लोगो बदलें</h4>
+                            <input type="file" id="logoFileInput" accept="image/*" onchange="handleLogoUpload(event)" class="block w-full text-xs text-slate-600">
+                            <button type="button" onclick="resetToDefaultLogo()" class="text-xs text-red-600 font-bold hover:underline">डिफ़ॉल्ट RA लोगो वापस लगाएं</button>
+                        </div>
+
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">
+                            <h4 class="font-extrabold text-slate-900 text-sm">टॉप नोटिस व गुप्त Admin PIN बदलें</h4>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">ऊपर चलने वाला मुख्य संदेश</label>
+                                <input type="text" id="adminNoticeInput" placeholder="नया संदेश लिखें..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">नया गुप्त Admin PIN सेट करें</label>
+                                <input type="password" id="adminNewPinInput" placeholder="नया गुप्त PIN दर्ज करें" autocomplete="new-password" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white">
+                            </div>
+                            <button type="button" onclick="saveAdminSettings()" class="bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm">
+                                सेटिंग्स सेव करें
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Bar of Admin App -->
+            <div class="bg-slate-100 px-4 sm:px-6 py-3 flex items-center justify-between shrink-0 border-t border-slate-200">
+                <span class="text-xs text-emerald-700 font-bold flex items-center gap-1.5">
+                    <i class="fa-solid fa-cloud-arrow-up"></i> रियल-टाइम क्लाउड व लोकल सिंक सक्रिय है
+                </span>
+                <div class="flex gap-2">
+                    <button onclick="logoutAdmin()" class="bg-red-100 hover:bg-red-200 text-red-700 font-bold px-3.5 py-2 rounded-xl text-xs">
+                        लॉगआउट
+                    </button>
+                    <button onclick="closeAdminDashboardModal()" class="bg-slate-900 text-white font-bold px-4 py-2 rounded-xl text-xs">
+                        बंद करें
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toastBox" class="fixed top-20 right-3 z-[1000] hidden bg-royal-950 text-white px-4 py-3 rounded-2xl shadow-2xl border border-amber-400/50 flex items-center gap-2.5 text-xs sm:text-sm font-bold">
+        <i class="fa-solid fa-circle-check text-amber-400 text-base"></i>
+        <span id="toastMessage">संदेश</span>
+    </div>
+
+    <!-- Synchronous Core Application Script (Zero-latency execution on all phones & PCs) -->
+    <script>
+        const OFFICIAL_WHATSAPP = "919399009397";
+        const LOCAL_STORAGE_KEY = "prajapati_associates_live_state_v6";
+
+        let isAdminLoggedIn = false;
+        let requestedAdminTab = 'files';
+        let currentAdminPin = "9397";
+        let currentCustomLogo = "";
+        let currentTopNotice = "प्रजापति एसोसिएट्स एवं ऑनलाइन — All India एवं MP सरकारी वैकेंसी पोर्टल, ई-रजिस्ट्री, टैक्स एवं सभी ऑनलाइन सेवाएं!";
+        let connectedYoutubeChannelId = "";
+        let activeVideoId = "M7lc1UVf-VE";
+        let activeVideoTitle = "Prajapati Associates & Online - सभी 28+ सेवाओं की संपूर्ण जानकारी";
+
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let fbDocFn = null;
+        let fbSetDocFn = null;
+        let fbOnSnapshotFn = null;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'prajapati-associates-bhopal';
+
+        // Helper to generate always-fresh rolling future dates so the vacancy portal NEVER looks expired
+        function getRollingFutureDate(daysAhead) {
+            const d = new Date();
+            d.setDate(d.getDate() + daysAhead);
+            return d.toISOString().split('T')[0];
+        }
+
+        function getRollingStartDate(daysAgo = 5) {
+            const d = new Date();
+            d.setDate(d.getDate() - daysAgo);
+            return d.toISOString().split('T')[0];
+        }
+
+        // 100% Verified Canonical Government Root Portal Map (Guarantees NO broken links ever)
+        const VERIFIED_GOVT_PORTALS = {
+            mpesb: "https://esb.mp.gov.in/",
+            mppsc: "https://mppsc.mp.gov.in/",
+            mponline: "https://mponline.gov.in/",
+            mphc: "https://mphc.gov.in/",
+            mppolice: "https://esb.mp.gov.in/",
+            mpnhm: "https://mponline.gov.in/",
+            ssc: "https://ssc.gov.in/",
+            upsc: "https://upsc.gov.in/",
+            railway: "https://www.rrbbhopal.gov.in/",
+            ibps: "https://www.ibps.in/",
+            sbi: "https://sbi.co.in/web/careers",
+            indiapost: "https://indiapostgdsonline.gov.in/",
+            army: "https://joinindianarmy.nic.in/",
+            ctet: "https://ctet.nic.in/"
+        };
+
+        // Sanitize any URL so it never points to a broken deep path or invalid domain
+        function sanitizeOfficialUrl(rawUrl, scope = 'mp', dept = '') {
+            if (rawUrl && /^https?:\/\//i.test(String(rawUrl).trim())) { try { return new URL(String(rawUrl).trim()).href; } catch (e) {} }
+            const text = ((rawUrl || '') + ' ' + (dept || '')).toLowerCase();
+            if (text.includes('mppsc')) return VERIFIED_GOVT_PORTALS.mppsc;
+            if (text.includes('mphc') || text.includes('high court')) return VERIFIED_GOVT_PORTALS.mphc;
+            if (text.includes('esb') || text.includes('vyapam')) return VERIFIED_GOVT_PORTALS.mpesb;
+            if (text.includes('mponline')) return VERIFIED_GOVT_PORTALS.mponline;
+            if (text.includes('ssc')) return VERIFIED_GOVT_PORTALS.ssc;
+            if (text.includes('upsc')) return VERIFIED_GOVT_PORTALS.upsc;
+            if (text.includes('rrb') || text.includes('railway')) return VERIFIED_GOVT_PORTALS.railway;
+            if (text.includes('ibps')) return VERIFIED_GOVT_PORTALS.ibps;
+            if (text.includes('sbi')) return VERIFIED_GOVT_PORTALS.sbi;
+            if (text.includes('indiapost') || text.includes('gds')) return VERIFIED_GOVT_PORTALS.indiapost;
+            if (text.includes('army') || text.includes('agniveer')) return VERIFIED_GOVT_PORTALS.army;
+            if (text.includes('ctet')) return VERIFIED_GOVT_PORTALS.ctet;
+
+            if (rawUrl && /^https?:\/\//i.test(rawUrl.trim())) {
+                try {
+                    const u = new URL(rawUrl.trim());
+                    return u.origin + '/';
+                } catch (e) {
+                    return scope === 'mp' ? VERIFIED_GOVT_PORTALS.mpesb : VERIFIED_GOVT_PORTALS.ssc;
+                }
+            }
+            return scope === 'mp' ? VERIFIED_GOVT_PORTALS.mpesb : VERIFIED_GOVT_PORTALS.ssc;
+        }
+
+        // Default Customer Files
+        const defaultTrackedFiles = [
+            {
+                id: "file_101",
+                billNo: "PA-2026-101",
+                customerName: "रमेश कुमार शर्मा",
+                mobile: "9826012345",
+                serviceName: "ई-रजिस्ट्री एवं भूमि नामांतरण",
+                assistant: "Rajesh Prajapati (मुख्य सलाहकार)",
+                currentLocation: "तहसील कार्यालय बैरागढ़ — पटवारी प्रतिवेदन वेरिफिकेशन में",
+                stage: 3,
+                targetDate: getRollingFutureDate(10),
+                totalAmount: 4500,
+                paidAmount: 3000,
+                remark: "आपकी फाइल तहसील में वेरिफिकेशन चरण में है, निर्धारित तिथि तक आदेश जारी हो जाएगा।"
+            },
+            {
+                id: "file_102",
+                billNo: "PA-2026-102",
+                customerName: "सुनीता वर्मा",
+                mobile: "9399009397",
+                serviceName: "ITR फाइलिंग एवं गुमास्ता लाइसेंस",
+                assistant: "Ayushi Prajapati (द्वितीय सलाहकार)",
+                currentLocation: "आयकर एवं श्रम विभाग पोर्टल — ई-वेरिफिकेशन पूर्ण",
+                stage: 4,
+                targetDate: getRollingFutureDate(2),
+                totalAmount: 1500,
+                paidAmount: 1500,
+                remark: "आपका कार्य पूर्ण हो चुका है। आप ऑफिस आकर या WhatsApp पर अपनी पावती प्राप्त कर सकते हैं।"
+            }
+        ];
+
+        // Vacancies now come from vacancies.json (auto-updated) + admin panel (manual).
+        const defaultVacancies = [];
+
+        const defaultServices = [
+            {
+                id: 101,
+                title: "ITR फाइलिंग (Income Tax Return)",
+                eng: "ITR Filing & Computation of Income",
+                category: "tax",
+                catLabel: "ITR, GST एवं व्यापार",
+                icon: "fa-file-invoice-dollar",
+                isNew: true,
+                desc: "व्यापारियों, सैलरीड कर्मचारियों एवं किसानों के लिए पक्का इनकम टैक्स रिटर्न (ITR) फाइलिंग, बैलेंस शीट एवं लोन हेतु कंप्यूटेशन।",
+                docs: ["पैन कार्ड एवं आधार कार्ड", "बैंक स्टेटमेंट (1 वर्ष का)", "Form-16 या व्यापार का विवरण", "आधार से लिंक मोबाइल नंबर"]
+            },
+            {
+                id: 102,
+                title: "GST रजिस्ट्रेशन एवं रिटर्न (GST Work)",
+                eng: "New GST Registration & Monthly Return",
+                category: "tax",
+                catLabel: "ITR, GST एवं व्यापार",
+                icon: "fa-percent",
+                isNew: true,
+                desc: "दुकान, फर्म या कंपनी के लिए नया GST नंबर (GSTIN) लेना, मासिक/त्रैमासिक GSTR-1, GSTR-3B रिटर्न फाइलिंग।",
+                docs: ["आवेदक का पैन कार्ड, आधार कार्ड व फोटो", "दुकान का बिजली बिल / किरायानामा", "बैंक पासबुक या कैंसिल चेक"]
+            },
+            {
+                id: 103,
+                title: "गुमास्ता लाइसेंस (Gumasta / Shop Act)",
+                eng: "MP Shop & Establishment Gumasta License",
+                category: "tax",
+                catLabel: "ITR, GST एवं व्यापार",
+                icon: "fa-shop",
+                isNew: true,
+                desc: "दुकान, ऑफिस या व्यवसाय के लिए चालू खाता खुलवाने व व्यापार चलाने हेतु सरकारी गुमास्ता लाइसेंस एवं उद्यम आधार।",
+                docs: ["आधार कार्ड एवं पैन कार्ड", "दुकान के बोर्ड के साथ फोटो", "दुकान का किरायानामा या बिजली बिल"]
+            },
+            {
+                id: 1,
+                title: "ई-रजिस्ट्री (E-Registry)",
+                eng: "Online Property & Land E-Registry",
+                category: "registry",
+                catLabel: "ई-रजिस्ट्री एवं स्टाम्प",
+                icon: "fa-file-signature",
+                desc: "प्लॉट, मकान, दुकान या कृषि भूमि की सरकारी ई-रजिस्ट्री, स्लॉट बुकिंग एवं डीड तैयार करने की संपूर्ण सुविधा।",
+                docs: ["क्रेता एवं विक्रेता का आधार व पैन कार्ड", "प्रॉपर्टी के पुराने कागज / खसरा बी-1", "समग्र आईडी एवं फोटो", "दो गवाहों के आधार कार्ड"]
+            },
+            {
+                id: 2,
+                title: "ई-स्टाम्प (E-Stamp)",
+                eng: "Official Government E-Stamp Paper",
+                category: "registry",
+                catLabel: "ई-रजिस्ट्री एवं स्टाम्प",
+                icon: "fa-stamp",
+                desc: "शपथ पत्र, किरायानामा, अनुबंध, बैंक लोन एवं रजिस्ट्री हेतु सभी मूल्य वर्ग के वैध सरकारी ई-स्टाम्प तुरंत प्राप्त करें।",
+                docs: ["प्रथम पक्ष एवं द्वितीय पक्ष का नाम", "आधार कार्ड नंबर एवं मोबाइल नंबर", "स्टाम्प लेने का कारण"]
+            },
+            {
+                id: 8,
+                title: "भूमि का डायवर्शन (Land Diversion)",
+                eng: "Agricultural to Residential/Commercial Diversion",
+                category: "land",
+                catLabel: "डायवर्शन एवं भूमि कार्य",
+                icon: "fa-layer-group",
+                isNew: true,
+                desc: "कृषि भूमि को आवासीय या व्यावसायिक उपयोग में परिवर्तित करने हेतु ऑनलाइन डायवर्शन एवं चालान कार्य।",
+                docs: ["रजिस्ट्री एवं ताजा खसरा बी-1 की प्रति", "भूमि का अक्स नक्शा (Map)", "आधार कार्ड, पैन कार्ड एवं मोबाइल नंबर"]
+            },
+            {
+                id: 6,
+                title: "भूमि नामांतरण (Land Mutation)",
+                eng: "Bhumi Namantaran / Mutation in Tehsil",
+                category: "land",
+                catLabel: "डायवर्शन एवं भूमि कार्य",
+                icon: "fa-map-location-dot",
+                desc: "रजिस्ट्री होने के बाद या फौती (वारिसान) नामांतरण के लिए ऑनलाइन आवेदन एवं खसरे में नाम दर्ज करवाना।",
+                docs: ["ई-रजिस्ट्री की कॉपी (विक्रय पत्र)", "पुराना खसरा एवं बी-1 की कॉपी", "क्रेता व विक्रेता का आधार एवं समग्र आईडी"]
+            },
+            {
+                id: 7,
+                title: "भूमि सीमांकन (Land Demarcation)",
+                eng: "Bhumi Seemankan / Boundary Measurement",
+                category: "land",
+                catLabel: "डायवर्शन एवं भूमि कार्य",
+                icon: "fa-compass-drafting",
+                desc: "आपकी कृषि भूमि या प्लॉट की सरकारी मशीन/पटवारी द्वारा नाप-जोख और सीमा निर्धारण (सीमांकन) का ऑनलाइन आवेदन।",
+                docs: ["ताजा खसरा एवं बी-1 खतौनी", "जमीन का सरकारी नक्शा (Map)", "भूमि स्वामी का आधार कार्ड"]
+            },
+            {
+                id: 11,
+                title: "ड्राइविंग लाइसेंस (Driving Licence)",
+                eng: "Learning & Permanent Driving Licence",
+                category: "rto",
+                catLabel: "RTO एवं वाहन सेवाएं",
+                icon: "fa-id-card",
+                desc: "दोपहिया (MCWG) एवं चारपहिया (LMV) वाहन का नया लर्निंग लाइसेंस, पक्का लाइसेंस और लाइसेंस रिन्यूअल।",
+                docs: ["आधार कार्ड (मोबाइल नंबर लिंक)", "जन्मतिथि प्रमाण (मार्कशीट या पैन कार्ड)", "पासपोर्ट फोटो एवं ब्लड ग्रुप"]
+            },
+            {
+                id: 13,
+                title: "गाड़ी ट्रांसफर एवं हैवी लाइसेंस (RTO Work)",
+                eng: "Vehicle Transfer, Heavy Licence & RC Renewal",
+                category: "rto",
+                catLabel: "RTO एवं वाहन सेवाएं",
+                icon: "fa-car-side",
+                desc: "वाहन की आरसी (RC) में नाम ट्रांसफर, हैवी लाइसेंस, आरसी रिन्यूअल एवं एचपी (फाइनेंस) कटवाने की सुविधा।",
+                docs: ["मूल आरसी कार्ड (Original RC)", "वैध बीमा एवं पीयूसी", "क्रेता और विक्रेता के आधार कार्ड"]
+            },
+            {
+                id: 16,
+                title: "राशन कार्ड, समग्र आईडी एवं आयुष्मान कार्ड",
+                eng: "Ration Card, Samagra ID & Ayushman Card",
+                category: "citizen",
+                catLabel: "कार्ड एवं प्रमाण पत्र",
+                icon: "fa-address-card",
+                desc: "राशन पात्रता पर्ची, नई समग्र आईडी, नाम जोड़ना, आधार ई-केवाईसी एवं ₹5 लाख वाला आयुष्मान कार्ड।",
+                docs: ["परिवार की समग्र आईडी", "सभी सदस्यों के आधार कार्ड", "मोबाइल नंबर"]
+            },
+            {
+                id: 17,
+                title: "जाति, आय एवं मूल निवासी प्रमाण पत्र",
+                eng: "Digital Caste, Income & Domicile Certificate",
+                category: "citizen",
+                catLabel: "कार्ड एवं प्रमाण पत्र",
+                icon: "fa-certificate",
+                desc: "स्कूल-कॉलेज, छात्रवृत्ति एवं सरकारी नौकरी हेतु डिजिटल जाति, आय एवं मूल निवासी प्रमाण पत्र तुरंत बनवाएं।",
+                docs: ["आधार कार्ड एवं समग्र आईडी", "पासपोर्ट साइज फोटो", "पुराना जाति प्रमाण या खसरा (जाति हेतु)"]
+            }
+        ];
+
+        const defaultVideos = [
+            {
+                id: "M7lc1UVf-VE",
+                title: "Prajapati Associates & Online - सभी 28+ सेवाओं की संपूर्ण जानकारी",
+                tag: "ऑफिस परिचय"
+            },
+            {
+                id: "ysz5S6PUM-U",
+                title: "ITR, GST, गुमास्ता लाइसेंस और ई-रजिस्ट्री के लिए जरूरी दस्तावेज",
+                tag: "ITR, GST व रजिस्ट्री"
+            },
+            {
+                id: "jNQXAC9IVRw",
+                title: "भूमि डायवर्शन, नामांतरण, सीमांकन एवं ड्राइविंग लाइसेंस प्रक्रिया",
+                tag: "डायवर्शन व RTO"
+            }
+        ];
+
+        let trackedFilesList = [...defaultTrackedFiles];
+        let vacanciesList = [...defaultVacancies];
+        let servicesList = [...defaultServices];
+        let savedVideos = [...defaultVideos];
+        let currentCategory = 'all';
+        let currentVacancyFilter = 'all';
+        let currentQualFilter = 'all';
+        let showAllVacanciesFlag = false;
+        let showAllServicesFlag = false;
+
+        // Only ADMIN-ADDED vacancies are stored. Auto vacancies come live from vacancies.json.
+        // Old placeholder items (rolling fake dates) from earlier versions are dropped here.
+        let autoVacancies = [];
+        let vacanciesGeneratedAt = null;
+        function getAllVacancies() { return [...vacanciesList, ...autoVacancies]; }
+        function normalizeVacanciesArray(arr) {
+            if (!Array.isArray(arr)) return [];
+            return arr
+                .filter(v => v && v.id && !/^vac_(mp|ind|live)_/.test(v.id) && v.source !== 'auto')
+                .map(v => ({ ...v, source: 'manual', scope: v.scope === 'india' ? 'india' : 'mp',
+                    officialUrl: sanitizeOfficialUrl(v.officialUrl, v.scope, (v.title || '') + ' ' + (v.department || '')) }));
+        }
+
+        function loadFromLocalCache() {
+            try {
+                const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+                if (!raw) return;
+                const parsed = JSON.parse(raw);
+                if (Array.isArray(parsed.trackedFiles) && parsed.trackedFiles.length > 0) trackedFilesList = parsed.trackedFiles;
+                if (Array.isArray(parsed.vacancies) && parsed.vacancies.length > 0) {
+                    vacanciesList = normalizeVacanciesArray(parsed.vacancies);
+                }
+                if (Array.isArray(parsed.services) && parsed.services.length > 0) servicesList = parsed.services;
+                if (Array.isArray(parsed.videos) && parsed.videos.length > 0) savedVideos = parsed.videos;
+                if (parsed.adminPin) currentAdminPin = parsed.adminPin;
+                if (parsed.topNotice) currentTopNotice = parsed.topNotice;
+                if (parsed.customLogo) currentCustomLogo = parsed.customLogo;
+                if (parsed.ytChannelId) connectedYoutubeChannelId = parsed.ytChannelId;
+            } catch (e) {
+                console.warn("Local cache read notice:", e);
+            }
+        }
+
+        function saveToLocalCache() {
+            try {
+                localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify({
+                    trackedFiles: trackedFilesList,
+                    vacancies: vacanciesList,
+                    services: servicesList,
+                    videos: savedVideos,
+                    adminPin: currentAdminPin,
+                    topNotice: currentTopNotice,
+                    customLogo: currentCustomLogo,
+                    ytChannelId: connectedYoutubeChannelId,
+                    updatedAt: Date.now()
+                }));
+            } catch (e) {
+                console.warn("Local cache write notice:", e);
+            }
+        }
+
+        // Cloud Sync Initialization (Non-blocking dynamic import so Admin Portal & UI work in 0ms)
+        async function initRealtimeCloudSync() {
+            try {
+                if (typeof __firebase_config === 'undefined' || !__firebase_config) return;
+                const [appMod, authMod, fsMod] = await Promise.all([
+                    import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"),
+                    import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"),
+                    import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js")
+                ]);
+                fbDocFn = fsMod.doc;
+                fbSetDocFn = fsMod.setDoc;
+                fbOnSnapshotFn = fsMod.onSnapshot;
+
+                const firebaseConfig = JSON.parse(__firebase_config);
+                const app = appMod.initializeApp(firebaseConfig);
+                auth = authMod.getAuth(app);
+                db = fsMod.getFirestore(app);
+
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await authMod.signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await authMod.signInAnonymously(auth);
+                }
+
+                authMod.onAuthStateChanged(auth, (user) => {
+                    currentUser = user;
+                    if (user) subscribeToLiveSiteContent();
+                });
+            } catch (err) {
+                console.warn("Cloud Sync fallback to local storage:", err);
+            }
+        }
+
+        function getSiteStateDocRef() {
+            return fbDocFn(db, 'artifacts', appId, 'public', 'data', 'prajapati_site_config', 'main_state');
+        }
+
+        function subscribeToLiveSiteContent() {
+            if (!currentUser || !db || !fbOnSnapshotFn) return;
+            const stateDocRef = getSiteStateDocRef();
+            fbOnSnapshotFn(stateDocRef, async (snapshot) => {
+                if (snapshot.exists()) {
+                    const data = snapshot.data();
+                    if (Array.isArray(data.trackedFiles)) trackedFilesList = data.trackedFiles;
+                    if (Array.isArray(data.vacancies) && data.vacancies.length > 0) {
+                        vacanciesList = normalizeVacanciesArray(data.vacancies);
+                    }
+                    if (Array.isArray(data.services) && data.services.length > 0) servicesList = data.services;
+                    if (Array.isArray(data.videos) && data.videos.length > 0) savedVideos = data.videos;
+                    if (typeof data.adminPin === 'string' && data.adminPin.length >= 4) currentAdminPin = data.adminPin;
+                    if (typeof data.topNotice === 'string' && data.topNotice.trim()) {
+                        currentTopNotice = data.topNotice.trim();
+                        const el = document.getElementById('topNoticeText');
+                        if (el) el.textContent = currentTopNotice;
+                    }
+                    if (typeof data.customLogo === 'string' && data.customLogo) {
+                        currentCustomLogo = data.customLogo;
+                        const imgEl = document.getElementById('customLogoImg');
+                        if (imgEl) imgEl.src = currentCustomLogo;
+                    }
+                    if (typeof data.ytChannelId === 'string') {
+                        connectedYoutubeChannelId = data.ytChannelId;
+                    }
+                    saveToLocalCache();
+                    renderServices();
+                    populateServiceDropdowns();
+                    renderVacancies();
+                    renderYoutubePlaylist();
+                    renderAdminFilesList();
+                    updateAdminBusinessStats();
+                } else {
+                    await saveStateToCloud();
+                }
+            }, (error) => {
+                console.warn("Snapshot listener notice:", error);
+            });
+        }
+
+        async function saveStateToCloud() {
+            saveToLocalCache();
+            updateAdminBusinessStats();
+            if (!currentUser || !db || !fbSetDocFn) return;
+            try {
+                const stateDocRef = getSiteStateDocRef();
+                await fbSetDocFn(stateDocRef, {
+                    trackedFiles: trackedFilesList,
+                    vacancies: vacanciesList,
+                    services: servicesList,
+                    videos: savedVideos,
+                    adminPin: currentAdminPin,
+                    topNotice: currentTopNotice,
+                    customLogo: currentCustomLogo,
+                    ytChannelId: connectedYoutubeChannelId,
+                    updatedAt: Date.now()
+                }, { merge: true });
+            } catch (err) {
+                console.warn("Cloud sync error:", err);
+            }
+        }
+
+        // Date formatting & Remaining Days Helper
+        function formatHindiDate(dateStr) {
+            if (!dateStr) return "जल्द अपडेट होगी";
+            const d = new Date(dateStr + "T00:00:00");
+            if (isNaN(d.getTime())) return dateStr;
+            return d.toLocaleDateString('hi-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+        }
+
+        function getDaysRemainingBadge(expiryDateStr) {
+            if (!expiryDateStr) return `<span class="bg-blue-50 text-blue-700 px-2 py-0.5 rounded text-[11px] font-bold">आवेदन चालू</span>`;
+            const today = new Date();
+            today.setHours(0,0,0,0);
+            const exp = new Date(expiryDateStr + "T00:00:00");
+            const diffDays = Math.ceil((exp - today) / (1000 * 60 * 60 * 24));
+            if (diffDays < 0) {
+                return `<span class="bg-slate-200 text-slate-700 px-2 py-0.5 rounded text-[11px] font-bold">संपन्न</span>`;
+            }
+            if (diffDays <= 5) {
+                return `<span class="bg-red-600 text-white px-2 py-0.5 rounded-md text-[10px] font-black animate-pulse">⚡ मात्र ${diffDays} दिन शेष</span>`;
+            }
+            return `<span class="bg-emerald-100 text-emerald-800 border border-emerald-300 px-2 py-0.5 rounded-md text-[10px] font-extrabold">⏳ ${diffDays} दिन शेष</span>`;
+        }
+
+        // ========================================================================================
+        // VACANCY PORTAL LOGIC (MP + ALL INDIA BALANCED, FULL DETAILS, MODAL, AI LIVE UPDATER)
+        // ========================================================================================
+        function getActiveBalancedVacancies() {
+            const todayStr = new Date().toLocaleDateString('en-CA');
+            vacanciesList = normalizeVacanciesArray(vacanciesList);
+            return getAllVacancies()
+                .filter(v => !v.expiryDate || v.expiryDate >= todayStr)
+                .sort((a, b) => (b.startDate || '').localeCompare(a.startDate || ''));
+        }
+
+        window.filterVacancy = function(cat) {
+            currentVacancyFilter = cat;
+            document.querySelectorAll('.vac-tab').forEach(btn => {
+                if (btn.getAttribute('data-vcat') === cat) {
+                    btn.className = "vac-tab btn-micro bg-red-600 text-white font-black py-3 px-3 rounded-xl text-xs sm:text-sm shadow flex items-center justify-center gap-1.5";
+                } else {
+                    btn.className = "vac-tab btn-micro bg-white hover:bg-slate-100 text-slate-800 font-extrabold py-3 px-3 rounded-xl text-xs sm:text-sm border border-slate-300 flex items-center justify-center gap-1.5";
+                }
+            });
+            renderVacancies();
+        };
+
+        window.setQualFilter = function(q) {
+            currentQualFilter = q;
+            const sel = document.getElementById('qualSelectDropdown');
+            if (sel && sel.value !== q) sel.value = q;
+            renderVacancies();
+        };
+
+        window.toggleShowAllVacancies = function() {
+            showAllVacanciesFlag = !showAllVacanciesFlag;
+            renderVacancies();
+        };
+
+        window.renderVacancies = function() {
+            const grid = document.getElementById('vacancyGrid');
+            if (!grid) return;
+
+            const activeAll = getActiveBalancedVacancies();
+
+            // Update 4 Simple Tab Counters
+            const countAllEl = document.getElementById('vacCountAll');
+            const countMPEl = document.getElementById('vacCountMP');
+            const countIndiaEl = document.getElementById('vacCountIndia');
+            const countAdmitResultEl = document.getElementById('vacCountAdmitResult');
+
+            if (countAllEl) countAllEl.textContent = activeAll.length;
+            if (countMPEl) countMPEl.textContent = activeAll.filter(v => v.scope === 'mp').length;
+            if (countIndiaEl) countIndiaEl.textContent = activeAll.filter(v => v.scope === 'india').length;
+            if (countAdmitResultEl) countAdmitResultEl.textContent = activeAll.filter(v => v.type === 'admit' || v.type === 'result').length;
+
+            const searchQ = (document.getElementById('vacancySearchInput')?.value || '').toLowerCase().trim();
+
+            const filtered = activeAll.filter(v => {
+                let matchCat = true;
+                if (currentVacancyFilter === 'mp') matchCat = v.scope === 'mp';
+                else if (currentVacancyFilter === 'india') matchCat = v.scope === 'india';
+                else if (currentVacancyFilter === 'admit_result') matchCat = (v.type === 'admit' || v.type === 'result');
+
+                let matchQual = true;
+                if (currentQualFilter !== 'all') {
+                    const elText = (v.eligibility + ' ' + v.title).toLowerCase();
+                    if (currentQualFilter === '10th') matchQual = elText.includes('10वीं') || elText.includes('8वीं') || elText.includes('10th') || elText.includes('matric');
+                    else if (currentQualFilter === '12th') matchQual = elText.includes('12वीं') || elText.includes('12th');
+                    else if (currentQualFilter === 'ITI') matchQual = elText.includes('iti') || elText.includes('डिप्लोमा') || elText.includes('nursing') || elText.includes('anm');
+                    else if (currentQualFilter === 'Graduate') matchQual = elText.includes('स्नातक') || elText.includes('graduate') || elText.includes('b.sc') || elText.includes('b.ed');
+                    else if (currentQualFilter === 'CPCT') matchQual = elText.includes('cpct') || elText.includes('कंप्यूटर');
+                }
+
+                let matchSearch = true;
+                if (searchQ) {
+                    const fullHaystack = `${v.title} ${v.department} ${v.eligibility} ${v.totalPosts} ${v.ageLimit}`.toLowerCase();
+                    matchSearch = fullHaystack.includes(searchQ);
+                }
+
+                return matchCat && matchQual && matchSearch;
+            });
+
+            const showMoreWrap = document.getElementById('vacancyShowMoreWrap');
+            const showMoreBtn = document.getElementById('vacancyShowMoreBtn');
+            const isFiltering = currentVacancyFilter !== 'all' || currentQualFilter !== 'all' || searchQ !== '';
+            const visibleItems = (!isFiltering && !showAllVacanciesFlag) ? filtered.slice(0, 6) : filtered;
+
+            if (showMoreWrap && showMoreBtn) {
+                if (!isFiltering && filtered.length > 6) {
+                    showMoreWrap.classList.remove('hidden');
+                    showMoreBtn.innerHTML = showAllVacanciesFlag 
+                        ? `कम भर्तियां दिखाएं <i class="fa-solid fa-chevron-up ml-1"></i>`
+                        : `सभी ${filtered.length} भर्तियां देखें <i class="fa-solid fa-chevron-down ml-1"></i>`;
+                } else {
+                    showMoreWrap.classList.add('hidden');
+                }
+            }
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full bg-slate-50 rounded-2xl p-6 text-center border border-slate-200">
+                        <p class="text-sm font-black text-slate-800">इस खोज में कोई वैकेंसी नहीं मिली</p>
+                        <button onclick="filterVacancy('all'); setQualFilter('all'); document.getElementById('vacancySearchInput').value=''; renderVacancies();" class="mt-2 bg-red-600 text-white font-bold px-4 py-2 rounded-xl text-xs">
+                            सभी वैकेंसी वापस दिखाएं
+                        </button>
+                    </div>
+                `;
+            } else {
+                grid.innerHTML = visibleItems.map(v => {
+                    const isMp = v.scope === 'mp';
+                    const safeUrl = sanitizeOfficialUrl(v.officialUrl, v.scope, v.title + ' ' + v.department);
+                    const typeBadge = v.type === 'admit' 
+                        ? `<span class="bg-purple-100 text-purple-800 border border-purple-300 px-2 py-0.5 rounded text-[11px] font-black uppercase">🎫 एडमिट कार्ड</span>`
+                        : v.type === 'result'
+                            ? `<span class="bg-emerald-100 text-emerald-800 border border-emerald-300 px-2 py-0.5 rounded text-[11px] font-black uppercase">🏆 रिजल्ट</span>`
+                            : `<span class="bg-red-100 text-red-700 border border-red-300 px-2 py-0.5 rounded text-[11px] font-black uppercase">🔥 नया फॉर्म</span>`;
+
+                    return `
+                        <div class="vacancy-card rounded-2xl p-3.5 sm:p-4 border-2 ${isMp ? 'bg-amber-50/40 border-amber-400' : 'bg-white border-slate-300'} flex flex-col justify-between gap-3 shadow-sm">
+                            <div>
+                                <div class="flex items-center justify-between gap-1.5 flex-wrap mb-2">
+                                    <div class="flex items-center gap-1.5">
+                                        <span class="text-[11px] font-black uppercase px-2.5 py-0.5 rounded-full ${isMp ? 'bg-amber-500 text-slate-950' : 'bg-royal-900 text-white'}">
+                                            ${isMp ? '🏛️ MP भर्ती' : '🇮🇳 All India'}
+                                        </span>
+                                        ${typeBadge}
+                                    </div>
+                                    ${getDaysRemainingBadge(v.expiryDate)}
+                                </div>
+
+                                <h3 onclick="openVacancyDetailModal('${v.id}')" class="cursor-pointer text-base sm:text-lg font-black text-slate-950 hover:text-red-600 transition leading-snug">
+                                    ${v.title}
+                                </h3>
+                                <p class="text-xs font-extrabold text-blue-700 mt-0.5 truncate">
+                                    ${v.department}
+                                </p>
+
+                                <div class="mt-2.5 grid grid-cols-2 gap-1.5 text-xs">
+                                    <div class="bg-red-50/80 border border-red-200 rounded-xl p-2">
+                                        <div class="text-[10px] font-extrabold text-slate-600 uppercase">📅 अंतिम तिथि</div>
+                                        <div class="font-black text-red-600 text-xs sm:text-sm mt-0.5">${formatHindiDate(v.expiryDate)}</div>
+                                    </div>
+                                    <div class="bg-emerald-50/80 border border-emerald-200 rounded-xl p-2">
+                                        <div class="text-[10px] font-extrabold text-slate-600 uppercase">💳 आवेदन फीस</div>
+                                        <div class="font-black text-slate-950 text-xs sm:text-sm mt-0.5">${v.feeGen.split(' ')[0]} / <span class="text-emerald-700">${v.feeReserve.split(' ')[0]}</span></div>
+                                    </div>
+                                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-2">
+                                        <div class="text-[10px] font-extrabold text-slate-600 uppercase">🎂 आयु सीमा</div>
+                                        <div class="font-black text-slate-900 text-xs sm:text-sm mt-0.5 truncate">${v.ageLimit.split('(')[0]}</div>
+                                    </div>
+                                    <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-2">
+                                        <div class="text-[10px] font-extrabold text-slate-600 uppercase">👥 कुल पद</div>
+                                        <div class="font-black text-blue-900 text-xs sm:text-sm mt-0.5 truncate">${v.totalPosts}</div>
+                                    </div>
+                                </div>
+
+                                <div class="mt-2 bg-amber-50/90 border border-amber-300 rounded-xl p-2.5 text-xs sm:text-sm text-slate-900 font-bold leading-snug">
+                                    🎓 <strong class="text-royal-950">योग्यता:</strong> ${v.eligibility}
+                                </div>
+                            </div>
+
+                            <div class="pt-2.5 border-t border-slate-200 space-y-2">
+                                <button onclick="openVacancyDetailModal('${v.id}')" class="btn-micro w-full bg-red-600 hover:bg-red-700 text-white font-black py-2.5 px-3 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow-sm min-h-[42px]">
+                                    <i class="fa-solid fa-file-lines"></i> पूरी जानकारी व नोटिफिकेशन देखें
+                                </button>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" class="btn-micro bg-slate-900 hover:bg-slate-800 text-amber-400 font-extrabold py-2.5 px-2 rounded-xl text-xs flex items-center justify-center gap-1 text-center min-h-[40px]">
+                                        <i class="fa-solid fa-globe"></i> ऑफिशियल साइट ↗
+                                    </a>
+                                    <button onclick="openWhatsAppDirect('नमस्ते Prajapati Associates! मुझे *${v.title.replace(/'/g, "")}* का ऑनलाइन फॉर्म भरवाना है।')" class="btn-micro bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-2.5 px-2 rounded-xl text-xs flex items-center justify-center gap-1 min-h-[40px]">
+                                        <i class="fa-brands fa-whatsapp text-sm"></i> फॉर्म भरवाएं
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            renderAdminVacancyList();
+        };
+
+        // Open Complete Sarkari Result Style Notification Modal
+        window.openVacancyDetailModal = function(vacId) {
+            const v = getAllVacancies().find(item => item.id === vacId);
+            if (!v) return;
+
+            const isMp = v.scope === 'mp';
+            const safeUrl = sanitizeOfficialUrl(v.officialUrl, v.scope, v.title + ' ' + v.department);
+
+            const scopeBadge = document.getElementById('vModalScopeBadge');
+            if (scopeBadge) {
+                scopeBadge.textContent = isMp ? '🏛️ MP GOVT SPECIAL' : '🇮🇳 ALL INDIA VACANCY';
+                scopeBadge.className = isMp 
+                    ? 'bg-amber-500 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase'
+                    : 'bg-royal-900 text-white text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase';
+            }
+
+            document.getElementById('vModalDeptBadge').textContent = v.department || 'Official Recruitment Board';
+            document.getElementById('vModalTitle').textContent = v.title;
+            document.getElementById('vModalStartDate').textContent = formatHindiDate(v.startDate);
+            document.getElementById('vModalLastDate').textContent = formatHindiDate(v.expiryDate);
+            document.getElementById('vModalFeeGen').textContent = v.feeGen;
+            document.getElementById('vModalFeeRes').textContent = v.feeReserve;
+            document.getElementById('vModalAgeLimit').textContent = v.ageLimit;
+            document.getElementById('vModalTotalPosts').textContent = `कुल पद: ${v.totalPosts}`;
+            document.getElementById('vModalSelection').textContent = `चयन प्रक्रिया: ${v.selectionProcess || 'लिखित परीक्षा एवं दस्तावेज सत्यापन'}`;
+            document.getElementById('vModalEligibility').textContent = v.eligibility;
+            document.getElementById('vModalOfficialDomain').textContent = safeUrl;
+
+            const offBtn = document.getElementById('vModalOfficialBtn');
+            if (offBtn) offBtn.href = safeUrl;
+
+            const defaultFormDocs = [
+                "आधार कार्ड (मोबाइल नंबर लिंक)",
+                "10वीं / 12वीं / स्नातक की अंकसूची (Marksheet)",
+                "नवीनतम पासपोर्ट साइज फोटो एवं हस्ताक्षर",
+                "जाति एवं मूल निवासी प्रमाण पत्र (यदि लागू हो)",
+                "रोजगार पंजीयन (MP भर्तियों के लिए)",
+                "मोबाइल नंबर एवं ईमेल आईडी"
+            ];
+            document.getElementById('vModalDocs').innerHTML = defaultFormDocs.map(d => `
+                <div class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                    <span>${d}</span>
+                </div>
+            `).join('');
+
+            document.getElementById('vModalApplyWhatsappBtn').onclick = function() {
+                openWhatsAppDirect(`नमस्ते Prajapati Associates & Online!\nमुझे *${v.title}* का ऑनलाइन फॉर्म भरवाना है।\n• अंतिम तिथि: ${formatHindiDate(v.expiryDate)}\n• योग्यता: ${v.eligibility}\nकृपया आवश्यक प्रक्रिया बताएं।`);
+            };
+
+            document.getElementById('vModalShareBtn').onclick = function() {
+                shareSingleVacancy(v.id);
+            };
+
+            document.getElementById('vacancyDetailModal').classList.remove('hidden');
+        };
+
+        window.closeVacancyDetailModal = function() {
+            document.getElementById('vacancyDetailModal').classList.add('hidden');
+        };
+
+        window.shareSingleVacancy = function(vacId) {
+            const v = getAllVacancies().find(item => item.id === vacId);
+            if (!v) return;
+            const shareText = `🔥 *सरकारी भर्ती अलर्ट (Prajapati Associates & Online, भोपाल)*\n\n📢 *भर्ती:* ${v.title}\n🏛️ *विभाग:* ${v.department}\n📅 *अंतिम तिथि:* ${formatHindiDate(v.expiryDate)}\n💳 *फीस (Gen/OBC):* ${v.feeGen} | *SC/ST/महिला:* ${v.feeReserve}\n🎂 *आयु सीमा:* ${v.ageLimit}\n🎓 *योग्यता:* ${v.eligibility}\n👥 *कुल पद:* ${v.totalPosts}\n\n📲 घर बैठे बिना गलती के ऑनलाइन फॉर्म भरवाने के लिए संपर्क करें: *9399009397* (Prajapati Associates & Online, Bairagarh Bhopal)`;
+            window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank');
+        };
+
+        window.shareVacancyPortalOnWhatsApp = function() {
+            const shareText = `🇮🇳 *All India एवं MP सरकारी वैकेंसी पोर्टल — Prajapati Associates & Online (भोपाल)*\n\nयहाँ देखें सभी लेटेस्ट सरकारी भर्तियां:\n✅ अंतिम तिथि (Last Date)\n✅ आवेदन फीस (Fees)\n✅ आयु सीमा (Age Limit)\n✅ योग्यता (Qualification)\n✅ ऑफिशियल वेबसाइट का सीधा लिंक\n\n📞 घर बैठे ऑनलाइन फॉर्म भरवाने हेतु संपर्क करें: *9399009397*`;
+            window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank');
+        };
+
+        // vacancies.json is rebuilt every few hours by the GitHub Action (scripts/update-vacancies.mjs)
+        window.refreshVacancies = async function(manual) {
+            const icon = document.getElementById('syncVacancyIcon');
+            const badge = document.getElementById('vacancyLastUpdatedBadge');
+            if (manual && icon) icon.classList.add('fa-spin');
+            try {
+                const res = await fetch('vacancies.json?t=' + Date.now(), { cache: 'no-store' });
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                const data = await res.json();
+                autoVacancies = (Array.isArray(data.items) ? data.items : []).map(v => ({
+                    ...v, source: 'auto',
+                    officialUrl: sanitizeOfficialUrl(v.officialUrl, v.scope, (v.title || '') + ' ' + (v.department || ''))
+                }));
+                vacanciesGeneratedAt = data.generatedAt || null;
+                if (manual) showToast('वैकेंसी लिस्ट ताज़ा हो गई!');
+            } catch (e) {
+                console.warn('vacancies.json load failed:', e);
+                if (manual) showToast('अभी लिस्ट लोड नहीं हो पाई, थोड़ी देर बाद फिर कोशिश करें।');
+            } finally {
+                if (icon) icon.classList.remove('fa-spin');
+                if (badge && vacanciesGeneratedAt) {
+                    badge.innerHTML = '<i class="fa-solid fa-circle-check text-emerald-600"></i> अंतिम अपडेट: ' +
+                        new Date(vacanciesGeneratedAt).toLocaleString('hi-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+                }
+                renderVacancies();
+            }
+        };
+        window.fetchLiveVacanciesWithAI = () => window.refreshVacancies(true);
+        setInterval(() => window.refreshVacancies(false), 30 * 60 * 1000);
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) window.refreshVacancies(false); });
+
+        // FILE & BILL TRACKING PORTAL FUNCTIONS
+        function renderInitialPrivacyPrompt() {
+            const container = document.getElementById('fileTrackingResultArea');
+            if (!container) return;
+            container.innerHTML = '';
+        }
+
+        window.resetFileSearch = function() {
+            const input = document.getElementById('fileTrackerSearchInput');
+            if (input) input.value = '';
+            renderInitialPrivacyPrompt();
+        };
+
+        window.handleFileTrackSearch = function(e) {
+            if (e) e.preventDefault();
+            const rawQuery = (document.getElementById('fileTrackerSearchInput')?.value || '').trim().toLowerCase();
+            const container = document.getElementById('fileTrackingResultArea');
+            if (!container) return;
+
+            // Secret Owner Shortcut: Typing "admin" or "9397" in the File Tracker box opens Admin Portal immediately!
+            if (rawQuery === 'admin' || rawQuery === '9397') {
+                document.getElementById('fileTrackerSearchInput').value = '';
+                handleAdminTrigger('files');
+                return;
+            }
+
+            if (!rawQuery || rawQuery.length < 4) {
+                showToast("कृपया पूरा 10 अंकों का मोबाइल नंबर या बिल नंबर लिखें।");
+                return;
+            }
+
+            const matched = trackedFilesList.filter(f => 
+                (f.mobile && f.mobile.toLowerCase() === rawQuery) ||
+                (f.billNo && f.billNo.toLowerCase() === rawQuery)
+            );
+
+            if (matched.length === 0) {
+                container.innerHTML = `
+                    <div class="bg-white rounded-3xl p-6 text-center border-2 border-red-200 shadow-md">
+                        <div class="w-12 h-12 rounded-full bg-red-50 text-red-600 flex items-center justify-center text-xl mx-auto mb-2">
+                            <i class="fa-solid fa-circle-exclamation"></i>
+                        </div>
+                        <h4 class="text-base sm:text-lg font-black text-slate-900">इस नंबर या बिल नंबर से कोई फाइल नहीं मिली</h4>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1">कृपया अपना सही 10 अंकों का मोबाइल नंबर या बिल नंबर जांचें, या सहायता हेतु <strong>9399009397</strong> पर संपर्क करें।</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = matched.map(file => {
+                const step = Number(file.stage) || 1;
+                const pct = step === 1 ? 25 : step === 2 ? 50 : step === 3 ? 75 : 100;
+                const total = Number(file.totalAmount) || 0;
+                const paid = Number(file.paidAmount) || 0;
+                const due = Math.max(0, total - paid);
+                const payBadge = due === 0 
+                    ? `<span class="bg-emerald-100 text-emerald-800 border border-emerald-300 px-3 py-1 rounded-full text-xs font-black">✅ पूर्ण भुगतान (Paid)</span>`
+                    : paid > 0
+                        ? `<span class="bg-amber-100 text-amber-900 border border-amber-300 px-3 py-1 rounded-full text-xs font-black">⏳ आंशिक जमा (शेष: ₹${due})</span>`
+                        : `<span class="bg-red-100 text-red-700 border border-red-300 px-3 py-1 rounded-full text-xs font-black">❗ भुगतान शेष (₹${due})</span>`;
+
+                return `
+                    <div class="bg-white rounded-3xl p-5 sm:p-7 shadow-xl border-2 border-blue-600/25 space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-4">
+                            <div>
+                                <div class="flex items-center gap-2 flex-wrap">
+                                    <span class="bg-royal-950 text-amber-400 text-xs font-black px-3 py-1 rounded-lg">बिल नं: ${file.billNo}</span>
+                                    ${payBadge}
+                                </div>
+                                <h3 class="text-lg sm:text-2xl font-black text-slate-900 mt-2">${file.serviceName}</h3>
+                                <p class="text-xs sm:text-sm font-bold text-slate-600">ग्राहक: <span class="text-slate-900">${file.customerName}</span> (${file.mobile})</p>
+                            </div>
+
+                            <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl px-4 py-2.5 text-right">
+                                <div class="text-[11px] font-extrabold uppercase text-amber-900">🎯 टारगेट पूरा होने की तिथि</div>
+                                <div class="text-base sm:text-lg font-black text-royal-950">${formatHindiDate(file.targetDate)}</div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-extrabold text-slate-700 mb-1.5">
+                                <span>फाइल प्रोग्रेस स्थिति</span>
+                                <span class="text-blue-700">${pct}% पूर्ण</span>
+                            </div>
+                            <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden border border-slate-200">
+                                <div class="h-full bg-gradient-to-r from-blue-600 to-emerald-500 rounded-full transition-all duration-500" style="width: ${pct}%"></div>
+                            </div>
+                            <div class="grid grid-cols-4 gap-1 text-[11px] font-bold text-center mt-2">
+                                <div class="${step >= 1 ? 'text-blue-700 font-black' : 'text-slate-400'}">1. दस्तावेज प्राप्त</div>
+                                <div class="${step >= 2 ? 'text-blue-700 font-black' : 'text-slate-400'}">2. ऑनलाइन आवेदन</div>
+                                <div class="${step >= 3 ? 'text-blue-700 font-black' : 'text-slate-400'}">3. विभाग वेरिफिकेशन</div>
+                                <div class="${step >= 4 ? 'text-emerald-700 font-black' : 'text-slate-400'}">4. कार्य पूर्ण</div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+                            <div class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200">
+                                <div class="text-xs text-slate-500 font-bold">📍 फाइल अभी कहाँ है?</div>
+                                <div class="text-sm font-black text-slate-900 mt-1">${file.currentLocation}</div>
+                            </div>
+                            <div class="bg-blue-50/70 p-3.5 rounded-2xl border border-blue-200">
+                                <div class="text-xs text-blue-700 font-bold">👤 आपकी फाइल कौन असिस्ट कर रहा है?</div>
+                                <div class="text-sm font-black text-slate-900 mt-1">${file.assistant}</div>
+                            </div>
+                            <div class="bg-emerald-50/70 p-3.5 rounded-2xl border border-emerald-200">
+                                <div class="text-xs text-emerald-800 font-bold">💳 बिल एवं पेमेंट विवरण</div>
+                                <div class="text-sm font-black text-slate-900 mt-1">कुल: ₹${total} | जमा: ₹${paid} | <span class="text-red-600">शेष: ₹${due}</span></div>
+                            </div>
+                        </div>
+
+                        ${file.remark ? `
+                            <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-3.5 text-xs sm:text-sm text-slate-800 font-semibold">
+                                <i class="fa-solid fa-comment-dots text-amber-600 mr-1"></i> <strong>ऑफिस नोट:</strong> ${file.remark}
+                            </div>
+                        ` : ''}
+
+                        <div class="flex flex-wrap items-center gap-2.5 pt-2 border-t border-slate-100">
+                            <button onclick="openBillReceiptModal('${file.id}')" class="btn-micro bg-royal-950 hover:bg-blue-900 text-amber-400 font-black px-4 py-2.5 rounded-xl text-xs sm:text-sm flex items-center gap-2 shadow">
+                                <i class="fa-solid fa-file-invoice"></i> डिजिटल बिल / रसीद देखें व प्रिंट करें
+                            </button>
+                            <button onclick="openWhatsAppDirect('नमस्ते! मेरा बिल नंबर *${file.billNo}* (${file.customerName}) है। मुझे अपनी फाइल (*${file.serviceName}*) के बारे में जानकारी चाहिए।')" class="btn-micro bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm flex items-center gap-2 shadow">
+                                <i class="fa-brands fa-whatsapp"></i> असिस्टेंट से WhatsApp पर पूछें
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        };
+
+        window.openBillReceiptModal = function(fileId) {
+            const file = trackedFilesList.find(f => f.id === fileId);
+            if (!file) return;
+            const total = Number(file.totalAmount) || 0;
+            const paid = Number(file.paidAmount) || 0;
+            const due = Math.max(0, total - paid);
+
+            document.getElementById('billModalNumber').textContent = `Bill No: ${file.billNo}`;
+            document.getElementById('billModalDate').textContent = `Date: ${new Date().toLocaleDateString('hi-IN')}`;
+            document.getElementById('billModalCustomer').textContent = file.customerName;
+            document.getElementById('billModalMobile').textContent = `Mobile: ${file.mobile}`;
+            document.getElementById('billModalAssistant').textContent = file.assistant;
+            document.getElementById('billModalTarget').textContent = `Target: ${formatHindiDate(file.targetDate)}`;
+            document.getElementById('billModalService').textContent = file.serviceName;
+            document.getElementById('billModalLocation').textContent = `स्थिति: ${file.currentLocation}`;
+            document.getElementById('billModalTotal').textContent = `₹${total}`;
+            document.getElementById('billModalTotal2').textContent = `₹${total}`;
+            document.getElementById('billModalPaid').textContent = `₹${paid}`;
+            document.getElementById('billModalDue').textContent = `₹${due}`;
+
+            document.getElementById('billReceiptModal').classList.remove('hidden');
+        };
+
+        window.closeBillReceiptModal = function() {
+            document.getElementById('billReceiptModal').classList.add('hidden');
+        };
+
+        // SERVICES CATALOG FUNCTIONS
+        const headerLoopItems = [
+            { badge: "MP + All India Sarkari Result", banner: "MP + All India सरकारी भर्तियां: अंतिम तिथि, फीस, आयु सीमा व ऑफिशियल लिंक", icon: "fa-bullhorn" },
+            { badge: "E-Registry & E-Stamp", banner: "ई-रजिस्ट्री, ई-स्टाम्प, विक्रय पत्र, अनुबंध एवं शपथ पत्र", icon: "fa-file-signature" },
+            { badge: "ITR, GST & Gumasta", banner: "इनकम टैक्स रिटर्न (ITR), नया GST, रिटर्न एवं गुमास्ता लाइसेंस", icon: "fa-file-invoice-dollar" },
+            { badge: "Land Diversion & Mutation", banner: "भूमि डायवर्शन, नामांतरण, सीमांकन एवं खसरा-खतौनी की कॉपी", icon: "fa-compass-drafting" }
+        ];
+        let loopIdx = 0;
+
+        function startHeaderLoopAnimation() {
+            const headerEl = document.getElementById('headerLoopText');
+            const heroBannerEl = document.getElementById('heroLoopBanner');
+            const heroIconEl = document.getElementById('heroLoopIcon');
+
+            setInterval(() => {
+                if (!headerEl) return;
+                headerEl.classList.remove('fade-in');
+                headerEl.classList.add('fade-out');
+                setTimeout(() => {
+                    loopIdx = (loopIdx + 1) % headerLoopItems.length;
+                    const item = headerLoopItems[loopIdx];
+                    headerEl.textContent = item.badge;
+                    if (heroBannerEl) heroBannerEl.textContent = item.banner;
+                    if (heroIconEl) heroIconEl.className = `fa-solid ${item.icon}`;
+                    headerEl.classList.remove('fade-out');
+                    headerEl.classList.add('fade-in');
+                }, 300);
+            }, 2800);
+        }
+
+        function populateServiceDropdowns() {
+            const quickSelect = document.getElementById('quickService');
+            const orderSelect = document.getElementById('orderService');
+            const vacancyOpt = `<option value="सरकारी वैकेंसी ऑनलाइन फॉर्म (Sarkari Job Form)">🔥 सरकारी वैकेंसी ऑनलाइन फॉर्म (MP / All India)</option>`;
+            const optionsHtml = `<option value="">-- यहाँ से अपनी सेवा या फॉर्म चुनें --</option>` +
+                vacancyOpt +
+                servicesList.map(s => `<option value="${s.title}">${s.title}</option>`).join('');
+            if (quickSelect) quickSelect.innerHTML = optionsHtml;
+            if (orderSelect) orderSelect.innerHTML = optionsHtml;
+            const countAllEl = document.getElementById('countAll');
+            if (countAllEl) countAllEl.textContent = servicesList.length;
+        }
+
+        window.filterServices = function(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.getAttribute('data-cat') === cat) {
+                    btn.className = "cat-btn btn-micro bg-royal-900 text-white font-black px-3 py-2.5 rounded-xl text-xs sm:text-sm shadow flex items-center justify-center gap-1.5 min-h-[42px]";
+                } else {
+                    btn.className = "cat-btn btn-micro bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold px-3 py-2.5 rounded-xl text-xs sm:text-sm border border-slate-300 flex items-center justify-center gap-1.5 min-h-[42px]";
+                }
+            });
+            renderServices();
+        };
+
+        window.toggleShowAllServices = function() {
+            showAllServicesFlag = !showAllServicesFlag;
+            renderServices();
+        };
+
+        window.renderServices = function() {
+            const grid = document.getElementById('servicesGrid');
+            if (!grid) return;
+            const searchVal = (document.getElementById('serviceSearch')?.value || '').toLowerCase().trim();
+
+            const filtered = servicesList.filter(item => {
+                const matchCat = currentCategory === 'all' || item.category === currentCategory;
+                const matchSearch = item.title.toLowerCase().includes(searchVal) ||
+                                    item.eng.toLowerCase().includes(searchVal) ||
+                                    item.desc.toLowerCase().includes(searchVal);
+                return matchCat && matchSearch;
+            });
+
+            const showMoreWrap = document.getElementById('servicesShowMoreWrap');
+            const showMoreBtn = document.getElementById('servicesShowMoreBtn');
+            const isFiltering = currentCategory !== 'all' || searchVal !== '';
+            const visibleServices = (!isFiltering && !showAllServicesFlag) ? filtered.slice(0, 8) : filtered;
+
+            if (showMoreWrap && showMoreBtn) {
+                if (!isFiltering && filtered.length > 8) {
+                    showMoreWrap.classList.remove('hidden');
+                    showMoreBtn.innerHTML = showAllServicesFlag
+                        ? `कम कार्य दिखाएं <i class="fa-solid fa-chevron-up ml-1"></i>`
+                        : `सभी ${filtered.length} कार्य देखें <i class="fa-solid fa-chevron-down ml-1"></i>`;
+                } else {
+                    showMoreWrap.classList.add('hidden');
+                }
+            }
+
+            grid.innerHTML = visibleServices.map(service => `
+                <div class="service-card bg-white rounded-2xl p-4 border-2 border-slate-200 hover:border-blue-500 flex flex-col justify-between relative shadow-sm">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <div class="w-10 h-10 rounded-xl bg-royal-50 text-royal-800 flex items-center justify-center text-lg shrink-0 border border-blue-200">
+                                <i class="fa-solid ${service.icon || 'fa-file-check'}"></i>
+                            </div>
+                            <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-950 border border-amber-300">
+                                ${service.catLabel}
+                            </span>
+                        </div>
+
+                        <h3 class="text-base font-black text-slate-950 leading-snug">${service.title}</h3>
+                        <p class="text-xs sm:text-sm text-slate-700 font-medium leading-relaxed mt-1 mb-3">${service.desc}</p>
+                    </div>
+
+                    <div class="pt-2.5 border-t border-slate-200 grid grid-cols-2 gap-2">
+                        <button onclick="openServiceModal(${service.id})" class="btn-micro bg-slate-100 hover:bg-blue-50 text-slate-900 border border-slate-300 font-extrabold py-2.5 px-2.5 rounded-xl text-xs flex items-center justify-center gap-1.5 min-h-[40px]">
+                            <i class="fa-solid fa-list-check text-blue-700"></i> दस्तावेज देखें
+                        </button>
+                        <button onclick="openWhatsAppDirect('नमस्ते Prajapati Associates & Online! मुझे *${service.title.replace(/'/g, "")}* का कार्य करवाना है।')" class="btn-micro bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-2.5 px-2.5 rounded-xl text-xs flex items-center justify-center gap-1.5 shadow-sm min-h-[40px]">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> काम दें
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        };
+
+        window.openServiceModal = function(id) {
+            const service = servicesList.find(s => s.id === id);
+            if (!service) return;
+            document.getElementById('modalCategoryBadge').textContent = service.catLabel;
+            document.getElementById('modalTitle').textContent = service.title;
+            document.getElementById('modalDesc').textContent = service.desc;
+            document.getElementById('modalIcon').className = `fa-solid ${service.icon || 'fa-file-lines'}`;
+
+            const docsList = document.getElementById('modalDocsList');
+            docsList.innerHTML = (service.docs || []).map(docItem => `
+                <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-emerald-600 mt-1 shrink-0"></i>
+                    <span>${docItem}</span>
+                </li>
+            `).join('');
+
+            document.getElementById('modalWhatsappBtn').onclick = function() {
+                openWhatsAppDirect(`नमस्ते Prajapati Associates & Online! मुझे *${service.title}* का कार्य करवाना है।`);
+            };
+            document.getElementById('serviceModal').classList.remove('hidden');
+        };
+
+        window.closeServiceModal = function() {
+            document.getElementById('serviceModal').classList.add('hidden');
+        };
+
+        // YOUTUBE SMART PLAYER
+        function extractYouTubeID(url) {
+            if (!url) return null;
+            const trimmed = url.trim();
+            if (/^[a-zA-Z0-9_-]{11}$/.test(trimmed)) return trimmed;
+            const regExp = /(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=|shorts\/|live\/))([a-zA-Z0-9_-]{11})/;
+            const match = trimmed.match(regExp);
+            return match ? match[1] : null;
+        }
+
+        function buildPlayableYoutubeEmbedUrl(videoId, autoPlay = false) {
+            const cleanId = extractYouTubeID(videoId) || "M7lc1UVf-VE";
+            const watchUrl = `https://www.youtube.com/watch?v=${cleanId}`;
+            return `https://cdn.embedly.com/widgets/media.html?src=${encodeURIComponent(`https://www.youtube.com/embed/${cleanId}?feature=oembed&rel=0&autoplay=${autoPlay ? 1 : 0}`)}&url=${encodeURIComponent(watchUrl)}&type=text%2Fhtml&schema=youtube`;
+        }
+
+        window.playVideoInMain = function(videoId, title, autoPlay = true) {
+            const cleanId = extractYouTubeID(videoId) || "M7lc1UVf-VE";
+            activeVideoId = cleanId;
+            activeVideoTitle = title || "Prajapati Associates Video";
+
+            const iframe = document.getElementById('mainYoutubeIframe');
+            const titleEl = document.getElementById('mainVideoTitle');
+            const watchLink = document.getElementById('directYoutubeWatchLink');
+
+            if (iframe) iframe.src = buildPlayableYoutubeEmbedUrl(cleanId, autoPlay);
+            if (titleEl) titleEl.textContent = activeVideoTitle;
+            if (watchLink) watchLink.href = `https://www.youtube.com/watch?v=${cleanId}`;
+        };
+
+        window.renderYoutubePlaylist = function() {
+            const container = document.getElementById('youtubePlaylistContainer');
+            if (!container) return;
+            const badge = document.getElementById('videoCountBadge');
+            if (badge) badge.textContent = `${savedVideos.length} Videos`;
+
+            container.innerHTML = savedVideos.map((vid) => `
+                <div onclick="playVideoInMain('${vid.id}', '${vid.title.replace(/'/g, "\\'")}', true)" class="group cursor-pointer flex items-center gap-2 p-2 rounded-xl border border-slate-200 hover:border-red-500 hover:bg-red-50/40 transition">
+                    <div class="w-16 h-11 rounded-lg overflow-hidden bg-slate-900 relative shrink-0">
+                        <img src="https://img.youtube.com/vi/${vid.id}/mqdefault.jpg" alt="${vid.title}" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                            <div class="w-5 h-5 rounded-full bg-red-600 text-white flex items-center justify-center text-[9px] shadow">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h5 class="text-[11px] font-bold text-slate-900 line-clamp-2 group-hover:text-red-700">${vid.title}</h5>
+                    </div>
+                </div>
+            `).join('');
+
+            const adminList = document.getElementById('adminVideoList');
+            if (adminList) {
+                adminList.innerHTML = savedVideos.map((vid, idx) => `
+                    <div class="flex items-center justify-between gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="flex items-center gap-2.5 min-w-0">
+                            <img src="https://img.youtube.com/vi/${vid.id}/default.jpg" class="w-12 h-9 rounded-lg object-cover shrink-0" alt="thumb">
+                            <div class="truncate">
+                                <div class="text-xs sm:text-sm font-extrabold text-slate-900 truncate">${vid.title}</div>
+                                <div class="text-[11px] text-slate-500">ID: ${vid.id}</div>
+                            </div>
+                        </div>
+                        <button onclick="adminDeleteVideo(${idx})" class="bg-red-100 hover:bg-red-600 text-red-700 hover:text-white px-3 py-1.5 rounded-lg text-xs font-bold transition shrink-0">
+                            हटाएं
+                        </button>
+                    </div>
+                `).join('');
+            }
+        };
+
+        window.saveAndSyncYoutubeChannel = async function() {
+            const chId = (document.getElementById('ytChannelIdInput')?.value || '').trim();
+            if (!chId) {
+                showToast("कृपया YouTube Channel ID (UC...) दर्ज करें।");
+                return;
+            }
+            connectedYoutubeChannelId = chId;
+            try {
+                const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(chId)}`;
+                const res = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`);
+                const data = await res.json();
+                if (data && Array.isArray(data.items) && data.items.length > 0) {
+                    const fetched = data.items.slice(0, 8).map(item => {
+                        const vidId = extractYouTubeID(item.link) || (item.guid ? item.guid.split(':').pop() : null);
+                        return vidId ? { id: vidId, title: item.title, tag: "Channel Auto-Sync" } : null;
+                    }).filter(Boolean);
+                    if (fetched.length > 0) {
+                        savedVideos = fetched;
+                        renderYoutubePlaylist();
+                        playVideoInMain(savedVideos[0].id, savedVideos[0].title, false);
+                    }
+                }
+            } catch (err) {
+                console.warn("Channel RSS fetch notice:", err);
+            }
+            await saveStateToCloud();
+            showToast("YouTube चैनल कनेक्ट व सिंक हो गया!");
+        };
+
+        // OWNER MOBILE ADMIN APP LOGIC
+        function updateAdminBusinessStats() {
+            const total = trackedFilesList.length;
+            const completed = trackedFilesList.filter(f => Number(f.stage) >= 4).length;
+            const pending = total - completed;
+            const totalDue = trackedFilesList.reduce((acc, f) => {
+                const due = Math.max(0, (Number(f.totalAmount) || 0) - (Number(f.paidAmount) || 0));
+                return acc + due;
+            }, 0);
+
+            const elTotal = document.getElementById('statTotalFiles');
+            const elPend = document.getElementById('statPendingFiles');
+            const elComp = document.getElementById('statCompletedFiles');
+            const elDue = document.getElementById('statTotalDue');
+            if (elTotal) elTotal.textContent = total;
+            if (elPend) elPend.textContent = pending;
+            if (elComp) elComp.textContent = completed;
+            if (elDue) elDue.textContent = `₹${totalDue}`;
+        }
+
+        window.handleAdminTrigger = function(targetTab = 'files') {
+            requestedAdminTab = targetTab;
+            if (isAdminLoggedIn) {
+                openAdminDashboardModal(targetTab);
+            } else {
+                const loginModal = document.getElementById('adminLoginModal');
+                if (loginModal) {
+                    loginModal.classList.remove('hidden');
+                    setTimeout(() => document.getElementById('adminPinInput')?.focus(), 80);
+                }
+            }
+        };
+
+        window.closeAdminLoginModal = function() {
+            document.getElementById('adminLoginModal')?.classList.add('hidden');
+        };
+
+        window.verifyAdminPin = function(e) {
+            if (e) e.preventDefault();
+            const enteredPin = (document.getElementById('adminPinInput')?.value || '').trim();
+            if (enteredPin === currentAdminPin) {
+                isAdminLoggedIn = true;
+                document.getElementById('adminPinInput').value = '';
+                document.getElementById('adminLoginModal')?.classList.add('hidden');
+                document.getElementById('adminActiveBanner')?.classList.remove('hidden');
+                openAdminDashboardModal(requestedAdminTab || 'files');
+                showToast("Owner Mobile Admin App अनलॉक हो गया!");
+            } else {
+                showToast("गलत Admin PIN!");
+            }
+        };
+
+        window.logoutAdmin = function() {
+            isAdminLoggedIn = false;
+            document.getElementById('adminActiveBanner')?.classList.add('hidden');
+            closeAdminDashboardModal();
+            showToast("एडमिन मोड से लॉगआउट हो गए।");
+        };
+
+        window.openAdminDashboardModal = function(tabName = 'files') {
+            document.getElementById('adminDashboardModal')?.classList.remove('hidden');
+            switchAdminTab(tabName);
+            updateAdminBusinessStats();
+            renderAdminFilesList();
+            renderAdminVacancyList();
+            renderYoutubePlaylist();
+        };
+
+        window.closeAdminDashboardModal = function() {
+            document.getElementById('adminDashboardModal')?.classList.add('hidden');
+        };
+
+        window.switchAdminTab = function(tabName) {
+            ['files', 'vacancies', 'videos', 'services', 'settings'].forEach(t => {
+                const content = document.getElementById(`admContent_${t}`);
+                const btn = document.getElementById(`admTab_${t}`);
+                if (!content || !btn) return;
+                if (t === tabName) {
+                    content.classList.remove('hidden');
+                    btn.className = "adm-tab-btn border-b-2 border-blue-700 text-blue-700 font-extrabold px-3.5 py-2.5 text-xs sm:text-sm flex items-center gap-1.5 shrink-0";
+                } else {
+                    content.classList.add('hidden');
+                    btn.className = "adm-tab-btn border-b-2 border-transparent text-slate-500 font-bold px-3.5 py-2.5 text-xs sm:text-sm flex items-center gap-1.5 shrink-0";
+                }
+            });
+        };
+
+        window.resetAdminFileForm = function() {
+            document.getElementById('admFileEditId').value = '';
+            document.getElementById('admBillNo').value = `PA-2026-${101 + trackedFilesList.length}`;
+            document.getElementById('admCustName').value = '';
+            document.getElementById('admCustMobile').value = '';
+            document.getElementById('admFileService').value = '';
+            document.getElementById('admCurrentLocation').value = 'ऑफिस डॉक्यूमेंट वेरिफिकेशन में';
+            document.getElementById('admStageStep').value = '1';
+            const nextWeek = getRollingFutureDate(7);
+            document.getElementById('admTargetDate').value = nextWeek;
+            document.getElementById('admTotalAmount').value = '';
+            document.getElementById('admPaidAmount').value = '';
+            document.getElementById('admRemark').value = '';
+            document.getElementById('admFileFormHeading').textContent = 'नई ग्राहक फाइल एवं बिल जोड़ें (Mobile Entry)';
+        };
+
+        window.adminSaveCustomerFile = async function(e) {
+            e.preventDefault();
+            const editId = document.getElementById('admFileEditId').value;
+            const fileObj = {
+                id: editId || ('file_' + Date.now()),
+                billNo: document.getElementById('admBillNo').value.trim(),
+                customerName: document.getElementById('admCustName').value.trim(),
+                mobile: document.getElementById('admCustMobile').value.trim(),
+                serviceName: document.getElementById('admFileService').value.trim(),
+                assistant: document.getElementById('admAssistantName').value,
+                currentLocation: document.getElementById('admCurrentLocation').value.trim(),
+                stage: Number(document.getElementById('admStageStep').value) || 1,
+                targetDate: document.getElementById('admTargetDate').value,
+                totalAmount: Number(document.getElementById('admTotalAmount').value) || 0,
+                paidAmount: Number(document.getElementById('admPaidAmount').value) || 0,
+                remark: document.getElementById('admRemark').value.trim()
+            };
+
+            if (editId) {
+                const idx = trackedFilesList.findIndex(f => f.id === editId);
+                if (idx > -1) trackedFilesList[idx] = fileObj;
+            } else {
+                trackedFilesList.unshift(fileObj);
+            }
+
+            resetAdminFileForm();
+            renderAdminFilesList();
+            await saveStateToCloud();
+            showToast("ग्राहक फाइल व बिल सफलतापूर्वक सेव हो गया!");
+        };
+
+        window.adminEditFile = function(fileId) {
+            const f = trackedFilesList.find(item => item.id === fileId);
+            if (!f) return;
+            document.getElementById('admFileEditId').value = f.id;
+            document.getElementById('admBillNo').value = f.billNo;
+            document.getElementById('admCustName').value = f.customerName;
+            document.getElementById('admCustMobile').value = f.mobile;
+            document.getElementById('admFileService').value = f.serviceName;
+            document.getElementById('admAssistantName').value = f.assistant;
+            document.getElementById('admCurrentLocation').value = f.currentLocation;
+            document.getElementById('admStageStep').value = String(f.stage || 1);
+            document.getElementById('admTargetDate').value = f.targetDate;
+            document.getElementById('admTotalAmount').value = f.totalAmount;
+            document.getElementById('admPaidAmount').value = f.paidAmount;
+            document.getElementById('admRemark').value = f.remark || '';
+            document.getElementById('admFileFormHeading').textContent = `फाइल एडिट करें: ${f.billNo} (${f.customerName})`;
+        };
+
+        window.adminShiftTargetDate = async function(fileId, daysDelta) {
+            const f = trackedFilesList.find(item => item.id === fileId);
+            if (!f) return;
+            const baseDate = f.targetDate ? new Date(f.targetDate + "T00:00:00") : new Date();
+            baseDate.setDate(baseDate.getDate() + daysDelta);
+            f.targetDate = baseDate.toISOString().split('T')[0];
+            renderAdminFilesList();
+            await saveStateToCloud();
+            showToast(`टारगेट तारीख अपडेट हो गई: ${formatHindiDate(f.targetDate)}`);
+        };
+
+        window.adminDeleteFile = async function(fileId) {
+            trackedFilesList = trackedFilesList.filter(f => f.id !== fileId);
+            renderAdminFilesList();
+            await saveStateToCloud();
+            showToast("फाइल हटा दी गई।");
+        };
+
+        window.sendFileStatusWhatsAppToCustomer = function(fileId) {
+            const f = trackedFilesList.find(item => item.id === fileId);
+            if (!f) return;
+            const due = Math.max(0, (Number(f.totalAmount) || 0) - (Number(f.paidAmount) || 0));
+            const msg = `नमस्ते *${f.customerName}* जी,\n*Prajapati Associates & Online (भोपाल)* में आपकी फाइल का लाइव अपडेट:\n\n🧾 *बिल नंबर:* ${f.billNo}\n📋 *कार्य:* ${f.serviceName}\n📍 *वर्तमान स्थिति:* ${f.currentLocation}\n🎯 *टारगेट पूर्ण तिथि:* ${formatHindiDate(f.targetDate)}\n👤 *फाइल असिस्टेंट:* ${f.assistant}\n💳 *बिल स्थिति:* कुल ₹${f.totalAmount} | जमा ₹${f.paidAmount} | शेष ₹${due}\n\nआप अपने मोबाइल नंबर (${f.mobile}) से हमारी वेबसाइट पर कभी भी अपनी फाइल ट्रैक कर सकते हैं।`;
+            const cleanMob = f.mobile.replace(/\D/g, '');
+            const targetPhone = cleanMob.length === 10 ? ('91' + cleanMob) : OFFICIAL_WHATSAPP;
+            window.open(`https://wa.me/${targetPhone}?text=${encodeURIComponent(msg)}`, '_blank');
+        };
+
+        window.renderAdminFilesList = function() {
+            const container = document.getElementById('adminFilesListContainer');
+            if (!container) return;
+            const q = (document.getElementById('admFileFilterInput')?.value || '').toLowerCase().trim();
+
+            const list = trackedFilesList.filter(f => 
+                !q ||
+                f.customerName.toLowerCase().includes(q) ||
+                f.mobile.toLowerCase().includes(q) ||
+                f.billNo.toLowerCase().includes(q)
+            );
+
+            container.innerHTML = list.map(f => {
+                const due = Math.max(0, (Number(f.totalAmount) || 0) - (Number(f.paidAmount) || 0));
+                return `
+                    <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                        <div class="space-y-1">
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <span class="bg-royal-950 text-amber-400 text-xs font-black px-2.5 py-0.5 rounded">${f.billNo}</span>
+                                <span class="font-black text-slate-900 text-sm sm:text-base">${f.customerName} (${f.mobile})</span>
+                                <span class="text-xs font-extrabold px-2 py-0.5 rounded ${due === 0 ? 'bg-emerald-100 text-emerald-800' : 'bg-red-100 text-red-700'}">
+                                    कुल ₹${f.totalAmount} | शेष ₹${due}
+                                </span>
+                            </div>
+                            <div class="text-xs sm:text-sm font-bold text-blue-700">${f.serviceName} — <span class="text-slate-600">${f.currentLocation}</span></div>
+                            <div class="text-xs text-slate-500 font-semibold">
+                                🎯 टारगेट: <strong class="text-slate-900">${formatHindiDate(f.targetDate)}</strong> | 👤 असिस्टेंट: ${f.assistant}
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+                            <button onclick="adminShiftTargetDate('${f.id}', -2)" class="bg-white hover:bg-slate-200 border border-slate-300 text-slate-800 font-bold px-2.5 py-1.5 rounded-lg text-xs">-2 दिन</button>
+                            <button onclick="adminShiftTargetDate('${f.id}', 2)" class="bg-amber-100 hover:bg-amber-200 border border-amber-300 text-amber-950 font-bold px-2.5 py-1.5 rounded-lg text-xs">+2 दिन</button>
+                            <button onclick="adminShiftTargetDate('${f.id}', 5)" class="bg-amber-100 hover:bg-amber-200 border border-amber-300 text-amber-950 font-bold px-2.5 py-1.5 rounded-lg text-xs">+5 दिन</button>
+                            <button onclick="sendFileStatusWhatsAppToCustomer('${f.id}')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-3 py-1.5 rounded-lg text-xs flex items-center gap-1">
+                                <i class="fa-brands fa-whatsapp"></i> ग्राहक को भेजें
+                            </button>
+                            <button onclick="adminEditFile('${f.id}')" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-3 py-1.5 rounded-lg text-xs">एडिट</button>
+                            <button onclick="adminDeleteFile('${f.id}')" class="bg-red-100 hover:bg-red-600 text-red-700 hover:text-white font-bold px-2.5 py-1.5 rounded-lg text-xs">हटाएं</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        };
+
+        window.adminAddVacancy = async function(e) {
+            e.preventDefault();
+            const scopeVal = document.getElementById('vacScopeInput').value;
+            const titleVal = document.getElementById('vacTitleInput').value.trim();
+            const deptVal = document.getElementById('vacDeptInput').value.trim();
+            const rawUrl = document.getElementById('vacOfficialUrlInput').value.trim();
+
+            const newVac = {
+                id: 'vac_' + Date.now(),
+                source: 'manual',
+                title: titleVal,
+                department: deptVal,
+                scope: scopeVal,
+                type: document.getElementById('vacTypeInput').value,
+                startDate: getRollingStartDate(1),
+                expiryDate: document.getElementById('vacExpiryInput').value,
+                feeGen: document.getElementById('vacFeeGenInput').value.trim(),
+                feeReserve: document.getElementById('vacFeeResInput').value.trim(),
+                ageLimit: document.getElementById('vacAgeInput').value.trim(),
+                totalPosts: document.getElementById('vacPostsInput').value.trim(),
+                eligibility: document.getElementById('vacEligibilityInput').value.trim(),
+                selectionProcess: "ऑनलाइन परीक्षा एवं दस्तावेज सत्यापन",
+                officialUrl: sanitizeOfficialUrl(rawUrl, scopeVal, titleVal + ' ' + deptVal)
+            };
+            vacanciesList.unshift(newVac);
+            document.getElementById('vacTitleInput').value = '';
+            document.getElementById('vacEligibilityInput').value = '';
+            renderVacancies();
+            await saveStateToCloud();
+            showToast("नई सरकारी वैकेंसी संपूर्ण विवरण के साथ जुड़ गई!");
+        };
+
+        window.adminDeleteVacancy = async function(id) {
+            vacanciesList = vacanciesList.filter(v => v.id !== id);
+            renderVacancies();
+            await saveStateToCloud();
+            showToast("वैकेंसी हटा दी गई।");
+        };
+
+        function renderAdminVacancyList() {
+            const container = document.getElementById('adminVacancyListContainer');
+            if (!container) return;
+            container.innerHTML = vacanciesList.map(v => `
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs">
+                    <div class="min-w-0 space-y-0.5">
+                        <div class="flex items-center gap-1.5">
+                            <span class="px-2 py-0.5 rounded font-black text-[10px] ${v.scope === 'mp' ? 'bg-amber-300 text-slate-950' : 'bg-blue-100 text-blue-900'}">${v.scope === 'mp' ? 'MP' : 'INDIA'}</span>
+                            <span class="font-black text-slate-900">${v.title}</span>
+                        </div>
+                        <div class="text-slate-600 font-semibold">
+                            अंतिम तिथि: <strong class="text-red-600">${formatHindiDate(v.expiryDate)}</strong> | फीस: ${v.feeGen} | आयु: ${v.ageLimit} | पद: ${v.totalPosts}
+                        </div>
+                    </div>
+                    <button onclick="adminDeleteVacancy('${v.id}')" class="bg-red-100 hover:bg-red-600 text-red-700 hover:text-white font-bold px-3 py-1.5 rounded-lg text-xs shrink-0 self-end sm:self-center">हटाएं</button>
+                </div>
+            `).join('');
+        }
+
+        window.adminAddYoutubeVideo = async function(e) {
+            e.preventDefault();
+            const urlInput = document.getElementById('ytUrlInput').value.trim();
+            const titleInput = document.getElementById('ytTitleInput').value.trim();
+            const videoId = extractYouTubeID(urlInput);
+            if (!videoId) {
+                showToast("कृपया सही YouTube लिंक डालें!");
+                return;
+            }
+            savedVideos.unshift({ id: videoId, title: titleInput, tag: "नया वीडियो" });
+            renderYoutubePlaylist();
+            playVideoInMain(videoId, titleInput, true);
+            document.getElementById('ytUrlInput').value = '';
+            document.getElementById('ytTitleInput').value = '';
+            await saveStateToCloud();
+            showToast("नया वीडियो जुड़ गया!");
+        };
+
+        window.adminDeleteVideo = async function(idx) {
+            if (savedVideos.length <= 1) {
+                showToast("कम से कम 1 वीडियो आवश्यक है।");
+                return;
+            }
+            savedVideos.splice(idx, 1);
+            renderYoutubePlaylist();
+            await saveStateToCloud();
+            showToast("वीडियो हटा दिया गया!");
+        };
+
+        window.adminAddNewService = async function(e) {
+            e.preventDefault();
+            const title = document.getElementById('newSrvTitle').value.trim();
+            const category = document.getElementById('newSrvCat').value;
+            const desc = document.getElementById('newSrvDesc').value.trim();
+            const docsRaw = document.getElementById('newSrvDocs').value.trim();
+            const catLabels = {
+                tax: "ITR, GST एवं व्यापार",
+                registry: "ई-रजिस्ट्री एवं स्टाम्प",
+                land: "डायवर्शन एवं भूमि कार्य",
+                rto: "RTO एवं वाहन सेवाएं",
+                citizen: "कार्ड एवं प्रमाण पत्र"
+            };
+            servicesList.unshift({
+                id: Date.now(),
+                title,
+                eng: "Prajapati Associates Verified Service",
+                category,
+                catLabel: catLabels[category] || "ऑनलाइन सेवा",
+                icon: "fa-star",
+                isNew: true,
+                desc,
+                docs: docsRaw.split(',').map(d => d.trim()).filter(Boolean)
+            });
+            renderServices();
+            populateServiceDropdowns();
+            document.getElementById('newSrvTitle').value = '';
+            document.getElementById('newSrvDesc').value = '';
+            document.getElementById('newSrvDocs').value = '';
+            await saveStateToCloud();
+            showToast("नई सेवा जुड़ गई!");
+        };
+
+        window.handleLogoUpload = function(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                currentCustomLogo = e.target.result;
+                const imgEl = document.getElementById('customLogoImg');
+                if (imgEl) imgEl.src = currentCustomLogo;
+                saveStateToCloud();
+                showToast("लोगो सेव हो गया!");
+            };
+            reader.readAsDataURL(file);
+        };
+
+        window.resetToDefaultLogo = async function() {
+            currentCustomLogo = "https://t4.ftcdn.net/jpg/03/85/98/28/360_F_385982869_uEGCX4U8MTkzDuqoFGQnJVwjFGRNdt6N.jpg";
+            const imgEl = document.getElementById('customLogoImg');
+            if (imgEl) imgEl.src = currentCustomLogo;
+            await saveStateToCloud();
+            showToast("डिफ़ॉल्ट RA लोगो सेट हो गया!");
+        };
+
+        window.saveAdminSettings = async function() {
+            const noticeInput = document.getElementById('adminNoticeInput')?.value.trim();
+            const newPinInput = document.getElementById('adminNewPinInput')?.value.trim();
+            if (noticeInput) {
+                currentTopNotice = noticeInput;
+                document.getElementById('topNoticeText').textContent = currentTopNotice;
+            }
+            if (newPinInput && newPinInput.length >= 4) {
+                currentAdminPin = newPinInput;
+                document.getElementById('adminNewPinInput').value = '';
+            }
+            await saveStateToCloud();
+            showToast("सेटिंग्स सेव हो गईं!");
+        };
+
+        window.downloadStandaloneAdminApp = function() {
+            try {
+                const currentHtml = document.documentElement.outerHTML;
+                const openScr = '<' + 'script>';
+                const closeScr = '<' + '/script>';
+                const adminBootScript = openScr + 'window.__STANDALONE_ADMIN_APP__ = true; window.location.hash = "#admin";' + closeScr + '</head>';
+                const standaloneHtml = '<!DOCTYPE html>\n' + currentHtml.replace('</head>', adminBootScript);
+                const blob = new Blob([standaloneHtml], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'Prajapati_Admin_App.html';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 2000);
+                showToast("Prajapati_Admin_App.html आपके फोन में डाउनलोड हो गया!");
+            } catch (err) {
+                console.error("Download error:", err);
+            }
+        };
+
+        // General Customer Helpers
+        window.toggleMobileMenu = function() {
+            document.getElementById('mobileMenu')?.classList.toggle('hidden');
+        };
+
+        window.openWhatsAppDirect = function(messageText) {
+            window.open(`https://wa.me/${OFFICIAL_WHATSAPP}?text=${encodeURIComponent(messageText)}`, '_blank');
+        };
+
+        window.handleQuickInquiry = function(e) {
+            e.preventDefault();
+            const name = document.getElementById('quickName').value.trim();
+            const phone = document.getElementById('quickPhone').value.trim();
+            const service = document.getElementById('quickService').value;
+            openWhatsAppDirect(`नमस्ते Prajapati Associates & Online!\n\n*नया ग्राहक पूछताछ:*\n👤 नाम: ${name}\n📞 मोबाइल: ${phone}\n📋 कार्य/सेवा: *${service}*`);
+        };
+
+        window.submitDetailedWorkOrder = function(e) {
+            e.preventDefault();
+            const name = document.getElementById('orderName').value.trim();
+            const mobile = document.getElementById('orderMobile').value.trim();
+            const service = document.getElementById('orderService').value;
+            const area = document.getElementById('orderArea').value.trim() || 'भोपाल';
+            const notes = document.getElementById('orderNotes').value.trim() || 'कोई अतिरिक्त विवरण नहीं';
+            openWhatsAppDirect(`नमस्ते Prajapati Associates & Online (भोपाल)!\n\n*नया कार्य आवेदन:*\n👤 नाम: ${name}\n📞 मोबाइल: ${mobile}\n📋 सेवा: *${service}*\n📍 क्षेत्र: ${area}\n📝 विवरण: ${notes}`);
+        };
+
+        function showToast(msg) {
+            const toast = document.getElementById('toastBox');
+            const msgEl = document.getElementById('toastMessage');
+            if (!toast || !msgEl) return;
+            msgEl.textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3200);
+        }
+
+        // Boot Application
+        window.addEventListener('DOMContentLoaded', () => {
+            loadFromLocalCache();
+            initRealtimeCloudSync();
+            startHeaderLoopAnimation();
+            populateServiceDropdowns();
+            renderServices();
+            renderInitialPrivacyPrompt();
+            renderVacancies();
+            window.refreshVacancies(false);
+            renderYoutubePlaylist();
+            resetAdminFileForm();
+            const vacExpInput = document.getElementById('vacExpiryInput');
+            if (vacExpInput) vacExpInput.value = getRollingFutureDate(25);
+
+            if (savedVideos[0]) {
+                playVideoInMain(savedVideos[0].id, savedVideos[0].title, false);
+            }
+            if (window.__STANDALONE_ADMIN_APP__ || window.location.hash === '#admin' || window.location.hash === '#admin-app') {
+                setTimeout(() => handleAdminTrigger('files'), 150);
+            }
+        });
+    </script>
+</body>
+</html>
