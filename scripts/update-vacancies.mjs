@@ -6,7 +6,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 
 const KEY = process.env.GEMINI_API_KEY;
-const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const FILE = new URL('../vacancies.json', import.meta.url);
 const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10); // IST
 const OFFICIAL = ['gov.in', 'nic.in', 'ac.in', 'ibps.in', 'sbi.co.in'];
