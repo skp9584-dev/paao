@@ -1,0 +1,44 @@
+name: Auto Update MP & All India Sarkari Vacancies
+
+on:
+  schedule:
+    # Runs automatically every 6 hours (4 times daily)
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - 'scripts/fetch-vacancies.js'
+      - '.github/workflows/update-vacancies.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update-vacancies:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch Live MP & India Vacancies and Remove Expired
+        run: node scripts/fetch-vacancies.js
+
+      - name: Commit & Push Updated vacancies.json
+        run: |
+          git config --local user.name "Prajapati Auto Bot"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet vacancies.json; then
+            echo "No changes in vacancies.json"
+          else
+            git add vacancies.json
+            git commit -m "Auto-update live MP & India vacancies ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
